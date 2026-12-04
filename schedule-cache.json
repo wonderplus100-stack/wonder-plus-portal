@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-04T04:24:09.045Z",
+  "updatedAt": "2026-12-04T13:44:09.359Z",
   "source": "formatted-schedule-sheet",
   "masterSource": "formatted-schedule-sheet",
   "scheduleCounts": {
@@ -1665,7 +1665,8 @@
       "高杉裕輔"
     ],
     "2026|12|5|regular|レギュラー異業種交流会|10:00-11:00": [
-      "大西正人"
+      "大西正人",
+      "志村優佳"
     ],
     "2026|12|10|regular|レギュラー異業種交流会|13:00-14:00": [
       "大西正人"

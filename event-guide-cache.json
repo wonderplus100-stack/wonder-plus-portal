@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-06T10:14:09.618Z",
+  "updatedAt": "2026-12-06T18:44:09.206Z",
   "source": "schedule-joined-event-guides",
   "count": 278,
   "eventGuides": [
@@ -25,8 +25,8 @@
       "venueAdjusted": false,
       "datetimeAdjusted": true,
       "matchedGuideTitle": "[東京 / 有楽町] Wonder+大新年会2027　🎌新年最初の乾杯から🥂　今年のビジネスを飛躍させる！",
-      "guideUpdatedAt": "2026-12-06T10:14:12.758Z",
-      "updatedAt": "2026-12-06T10:14:12.762Z"
+      "guideUpdatedAt": "2026-12-06T18:44:12.983Z",
+      "updatedAt": "2026-12-06T18:44:12.988Z"
     },
     {
       "id": "month1-wonder-8-横浜1on1wonder+-15:00-16:00",
@@ -50,7 +50,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+ 1on1",
       "guideUpdatedAt": "2026-10-06T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.762Z"
+      "updatedAt": "2026-12-06T18:44:12.988Z"
     },
     {
       "id": "month1-wonder-8-銀座wonder+it&engineer-19:30-21:00",
@@ -74,7 +74,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "銀座W∔Engineer Wonder+",
       "guideUpdatedAt": "2026-11-08T14:09:26.000Z",
-      "updatedAt": "2026-12-06T10:14:12.762Z"
+      "updatedAt": "2026-12-06T18:44:12.989Z"
     },
     {
       "id": "month1-wonder-11-新宿wonder+100人カフェ大新年会-13:00-15:00",
@@ -98,7 +98,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿100人カフェ Wonder+",
       "guideUpdatedAt": "2026-11-08T14:26:25.000Z",
-      "updatedAt": "2026-12-06T10:14:12.762Z"
+      "updatedAt": "2026-12-06T18:44:12.989Z"
     },
     {
       "id": "month1-wonder-12-熊本wonder+-13:00-14:30",
@@ -135,7 +135,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KUMAMOTO",
       "guideUpdatedAt": "2026-07-07T00:59:27.000Z",
-      "updatedAt": "2026-12-06T10:14:12.763Z"
+      "updatedAt": "2026-12-06T18:44:12.990Z"
     },
     {
       "id": "month1-wonder-12-静岡wonder+-19:30-21:00",
@@ -172,7 +172,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+SHIZUOKA",
       "guideUpdatedAt": "2026-06-28T03:54:08.000Z",
-      "updatedAt": "2026-12-06T10:14:12.763Z"
+      "updatedAt": "2026-12-06T18:44:12.990Z"
     },
     {
       "id": "month1-wonder-12-福岡wonder+-19:30-21:00",
@@ -209,7 +209,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+FUKUOKA",
       "guideUpdatedAt": "2026-08-09T13:41:54.000Z",
-      "updatedAt": "2026-12-06T10:14:12.764Z"
+      "updatedAt": "2026-12-06T18:44:12.991Z"
     },
     {
       "id": "month1-wonder-13-大阪wonder+-13:00-14:30",
@@ -246,7 +246,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+OSAKA",
       "guideUpdatedAt": "2026-06-28T04:13:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.764Z"
+      "updatedAt": "2026-12-06T18:44:12.991Z"
     },
     {
       "id": "month1-wonder-13-広島wonder+-14:00-15:30",
@@ -283,7 +283,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+HIROSHIMA",
       "guideUpdatedAt": "2026-06-28T01:41:17.000Z",
-      "updatedAt": "2026-12-06T10:14:12.764Z"
+      "updatedAt": "2026-12-06T18:44:12.991Z"
     },
     {
       "id": "month1-wonder-13-岡山wonder+-15:00-16:30",
@@ -320,7 +320,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+OKAYAMA",
       "guideUpdatedAt": "2026-09-10T08:32:24.000Z",
-      "updatedAt": "2026-12-06T10:14:12.764Z"
+      "updatedAt": "2026-12-06T18:44:12.993Z"
     },
     {
       "id": "month1-wonder-13-名古屋wonder+-19:30-21:00",
@@ -357,7 +357,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+NAGOYA",
       "guideUpdatedAt": "2026-06-28T03:50:40.000Z",
-      "updatedAt": "2026-12-06T10:14:12.765Z"
+      "updatedAt": "2026-12-06T18:44:12.993Z"
     },
     {
       "id": "month1-wonder-14-銀座wonder+40代以上-15:00-16:30",
@@ -380,8 +380,8 @@
       "venueAdjusted": false,
       "datetimeAdjusted": true,
       "matchedGuideTitle": "[東京 / 有楽町] 40代以上の異業種交流会「銀座Prime40」エグゼクティブ・大人の交流会",
-      "guideUpdatedAt": "2026-12-06T10:14:12.759Z",
-      "updatedAt": "2026-12-06T10:14:12.765Z"
+      "guideUpdatedAt": "2026-12-06T18:44:12.984Z",
+      "updatedAt": "2026-12-06T18:44:12.993Z"
     },
     {
       "id": "month1-wonder-14-横浜wonder+leaders-19:30-21:00",
@@ -411,7 +411,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "横浜Wonder+Leaders",
       "guideUpdatedAt": "2026-10-21T12:30:48.000Z",
-      "updatedAt": "2026-12-06T10:14:12.765Z"
+      "updatedAt": "2026-12-06T18:44:12.994Z"
     },
     {
       "id": "month1-wonder-14-新宿wonder+20代限定-19:30-21:00",
@@ -434,8 +434,8 @@
       "venueAdjusted": false,
       "datetimeAdjusted": true,
       "matchedGuideTitle": "[東京 / 新宿] Wonder+Only20s　東京「20代の異業種交流会」　同世代が盛り上がる",
-      "guideUpdatedAt": "2026-12-06T10:14:12.759Z",
-      "updatedAt": "2026-12-06T10:14:12.765Z"
+      "guideUpdatedAt": "2026-12-06T18:44:12.984Z",
+      "updatedAt": "2026-12-06T18:44:12.995Z"
     },
     {
       "id": "month1-wonder-15-銀座wonder+marketing-15:00-16:30",
@@ -465,7 +465,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 Wonder+Marketing",
       "guideUpdatedAt": "2026-11-06T03:07:18.000Z",
-      "updatedAt": "2026-12-06T10:14:12.766Z"
+      "updatedAt": "2026-12-06T18:44:12.995Z"
     },
     {
       "id": "month1-wonder-18-銀座wonder+beauty-15:00-16:30",
@@ -496,7 +496,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+Beauty",
       "guideUpdatedAt": "2026-09-23T07:48:47.000Z",
-      "updatedAt": "2026-12-06T10:14:12.766Z"
+      "updatedAt": "2026-12-06T18:44:12.995Z"
     },
     {
       "id": "month1-wonder-18-銀座wonder+gravity-19:30-21:00",
@@ -520,7 +520,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 +GravityWonder+",
       "guideUpdatedAt": "2026-11-17T00:40:16.000Z",
-      "updatedAt": "2026-12-06T10:14:12.766Z"
+      "updatedAt": "2026-12-06T18:44:12.997Z"
     },
     {
       "id": "month1-wonder-18-新宿wonder+coaching＆career-19:30-21:00",
@@ -529,22 +529,22 @@
       "month": 1,
       "day": 18,
       "title": "新宿 Wonder+Coaching＆Career",
-      "eventName": "[東京 / 新宿] Wonder+Coaching＆LifeCareerDisgn　コーチング・キャリア支援・カウンセリング 人材育成・ライフデザイン業界のビジネス交流会",
+      "eventName": "[東京 / 新宿] Wonder+Coaching＆LifeCareerDesign　コーチング・キャリア支援・カウンセリング・人材育成・ライフデザイン業界のビジネス交流会",
       "scheduleTitle": "新宿 Wonder+Coaching＆Career",
       "scheduleMeta": "19:30-21:00",
       "venue": "新宿",
       "category": "wonder",
       "brand": "x:coachingandcareer",
-      "body": "【案内文】\n\nWonder+Coaching＆LifeCareerDisgn　コーチング・キャリア支援・カウンセリング 人材育成・ライフデザイン業界のビジネス交流会のご案内✨\n\nこんにちは！イベント運営事務局です。\n\nWonder+ Coaching & Life Career\nコーチング＆ライフキャリア\n東京・新宿の異業種交流会\n人の可能性を広げる人が、自分自身の可能性も広げる場所。\nコーチング・キャリア支援・カウンセリング・人材育成・ライフデザイン\nWonder+ コーチング＆ライフキャリアは、東京・新宿で開催する、コーチング、キャリア支援、カウンセリング、人材育成など、人の成長や人生の選択をサポートする方々が集まるテーマ型の異業種交流会です。\n同じ志を持つ仲間との情報交換や人脈づくり、ビジネスマッチング、協業パートナー探しなどを目的としたビジネス交流会です。\nすでに専門家として活動している方はもちろん、これからコーチングを学びたい方、独立・起業・副業を考えている方、関連分野の専門家と出会いたい方も歓迎します。\nこの交流会で広がる可能性\n✓ 同じ志を持つコーチやキャリア支援者との人脈づくり\n✓ 協業・共創・ビジネスパートナーとの出会い\n✓ 専門知識や集客、サービスづくりの情報交換\n✓ クライアントの相互紹介や新しい事業機会\n✓ 共同セミナー・企業研修・勉強会の企画\n✓ 自分自身のキャリアや働き方を広げるヒント\nこんな方におすすめの交流会です\nCOACHING｜コーチング（カウンセラー）\nライフコーチ、ビジネスコーチ、キャリアコーチ、エグゼクティブコーチ、メンタルコーチ・カウンセラー、コーチングスクール関係者など。\nCAREER｜キャリア・人材支援\nキャリアコンサルタント、キャリアアドバイザー、人材紹介、転職・就職支援、人事・採用担当者、人材育成、組織開発、企業研修講師など。\nLIFE DESIGN｜ライフデザイン\n心理カウンセラー、セミナー講師、コンサルタント、メンタルヘルス支援、自己理解支援、能力開発、ウェルビーイング、独立・起業支援に携わる方など。\n資格や活動実績がなくても参加できます！\nコーチング・カウンセリングを勉強中の方、これから仕事にしたい方、専門家と出会いたい方、新しいキャリアや働き方を模索している方も大歓迎です。\n専門性を掛け合わせ、新しいビジネスへ\nコーチング・カウンセラーやキャリア支援の仕事は、異なる専門性を持つ人とのつながりによって、新しいサービスやビジネスへと発展する可能性があります。\nコーチ × キャリアコンサルタント\n自己理解とキャリア設計を組み合わせたサービスづくり。\nビジネスコーチ × 企業研修講師\n企業向けの人材育成・リーダーシップ研修での協業。\nライフコーチ × カウンセラー\n専門性を活かした情報交換やクライアントの相互紹介。\nキャリア支援者 × 人材サービス企業\n転職支援やキャリア形成に関する新しい事業機会。\n競争相手ではなく、\n一緒に可能性を広げるパートナーへ。\n交流会の進行・スタイル\n参加者同士で会話や名刺交換を楽しみながら、お互いの活動や専門分野について理解を深める交流会です。\n講義やセミナーではなく、参加者同士の交流が中心です。初参加・一人参加の方も、お気軽にご参加ください。\n✓ 開催時間：約90分\n✓ 受付：開始時刻の15分前から\n✓ ソフトドリンク付き\n✓ 一人参加・初参加歓迎\n✓ スマートカジュアル推奨\n※参加人数や当日の状況により、交流形式を変更する場合があります。\n\n📅 イベント概要\n■ 日時\n19:15 オープン｜19:30 スタート｜21:00 クローズ\n1月18日(月) 19:30〜21:00（受付 19:15〜）\n\n■ 会場\nコンファレンス東京\n東京都新宿区西新宿1-19-5新宿幸容ビル4階\n\n■ 参加費\n男性 3,000円 / 女性 3,000円\nドリンク付き\n\n■ 定員\n35名\n\n■ 参加条件\n年齢制限：20歳以上\n\n🚫 安心安全ポリシー（禁止事項）\n違法行為、過度な営業行為、ネットワークビジネス・マルチ商法・宗教勧誘不可\n※前日・当日のキャンセルは参加費の100%が発生いたします。\n\n皆様のご参加をスタッフ一同、心よりお待ちしております。",
+      "body": "【案内文】\n\nWonder+Coaching＆LifeCareerDesign　コーチング・キャリア支援・カウンセリング・人材育成・ライフデザイン業界のビジネス交流会のご案内✨\n\nこんにちは！イベント運営事務局です。\n\nWonder+ Coaching & Life Career\nコーチング＆ライフキャリア\n東京・新宿の異業種交流会\n人の可能性を広げる人が、自分自身の可能性も広げる場所。\nコーチング・キャリア支援・カウンセリング・人材育成・ライフデザイン\nWonder+ コーチング＆ライフキャリアは、東京・新宿で開催する、コーチング、キャリア支援、カウンセリング、人材育成など、人の成長や人生の選択をサポートする方々が集まるテーマ型の異業種交流会です。\n同じ志を持つ仲間との情報交換や人脈づくり、ビジネスマッチング、協業パートナー探しなどを目的としたビジネス交流会です。\nすでに専門家として活動している方はもちろん、これからコーチングを学びたい方、独立・起業・副業を考えている方、関連分野の専門家と出会いたい方も歓迎します。\nこの交流会で広がる可能性\n✓ 同じ志を持つコーチやキャリア支援者との人脈づくり\n✓ 協業・共創・ビジネスパートナーとの出会い\n✓ 専門知識や集客、サービスづくりの情報交換\n✓ クライアントの相互紹介や新しい事業機会\n✓ 共同セミナー・企業研修・勉強会の企画\n✓ 自分自身のキャリアや働き方を広げるヒント\nこんな方におすすめの交流会です\nCOACHING｜コーチング（カウンセラー）\nライフコーチ、ビジネスコーチ、キャリアコーチ、エグゼクティブコーチ、メンタルコーチ・カウンセラー、コーチングスクール関係者など。\nCAREER｜キャリア・人材支援\nキャリアコンサルタント、キャリアアドバイザー、人材紹介、転職・就職支援、人事・採用担当者、人材育成、組織開発、企業研修講師など。\nLIFE DESIGN｜ライフデザイン\n心理カウンセラー、セミナー講師、コンサルタント、メンタルヘルス支援、自己理解支援、能力開発、ウェルビーイング、独立・起業支援に携わる方など。\n資格や活動実績がなくても参加できます！\nコーチング・カウンセリングを勉強中の方、これから仕事にしたい方、専門家と出会いたい方、新しいキャリアや働き方を模索している方も大歓迎です。\n専門性を掛け合わせ、新しいビジネスへ\nコーチング・カウンセラーやキャリア支援の仕事は、異なる専門性を持つ人とのつながりによって、新しいサービスやビジネスへと発展する可能性があります。\nコーチ × キャリアコンサルタント\n自己理解とキャリア設計を組み合わせたサービスづくり。\nビジネスコーチ × 企業研修講師\n企業向けの人材育成・リーダーシップ研修での協業。\nライフコーチ × カウンセラー\n専門性を活かした情報交換やクライアントの相互紹介。\nキャリア支援者 × 人材サービス企業\n転職支援やキャリア形成に関する新しい事業機会。\n競争相手ではなく、\n一緒に可能性を広げるパートナーへ。\n交流会の進行・スタイル\n参加者同士で会話や名刺交換を楽しみながら、お互いの活動や専門分野について理解を深める交流会です。\n講義やセミナーではなく、参加者同士の交流が中心です。初参加・一人参加の方も、お気軽にご参加ください。\n✓ 開催時間：約90分\n✓ 受付：開始時刻の15分前から\n✓ ソフトドリンク付き\n✓ 一人参加・初参加歓迎\n✓ スマートカジュアル推奨\n※参加人数や当日の状況により、交流形式を変更する場合があります。\n\n📅 イベント概要\n■ 日時\n19:15 オープン｜19:30 スタート｜21:00 クローズ\n1月18日(月) 19:30〜21:00（受付 19:15〜）\n\n■ 会場\nコンファレンス東京\n東京都新宿区西新宿1-19-5新宿幸容ビル4階\n\n■ 参加費\n男性 3,000円 / 女性 3,000円\nドリンク付き\n\n■ 定員\n35名\n\n■ 参加条件\n年齢制限：20歳以上\n\n🚫 安心安全ポリシー（禁止事項）\n違法行為、過度な営業行為、ネットワークビジネス・マルチ商法・宗教勧誘不可\n※前日・当日のキャンセルは参加費の100%が発生いたします。\n\n皆様のご参加をスタッフ一同、心よりお待ちしております。",
       "materialUrl": "",
       "attachments": [],
       "guideMatched": true,
       "guideLinked": false,
       "venueAdjusted": false,
       "datetimeAdjusted": true,
-      "matchedGuideTitle": "[東京 / 新宿] Wonder+Coaching＆LifeCareerDisgn　コーチング・キャリア支援・カウンセリング 人材育成・ライフデザイン業界のビジネス交流会",
-      "guideUpdatedAt": "2026-12-06T10:14:12.759Z",
-      "updatedAt": "2026-12-06T10:14:12.767Z"
+      "matchedGuideTitle": "[東京 / 新宿] Wonder+Coaching＆LifeCareerDesign　コーチング・キャリア支援・カウンセリング・人材育成・ライフデザイン業界のビジネス交流会",
+      "guideUpdatedAt": "2026-12-06T18:44:12.984Z",
+      "updatedAt": "2026-12-06T18:44:12.997Z"
     },
     {
       "id": "month1-wonder-19-横浜wonder+-15:00-16:30",
@@ -581,7 +581,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+YOKOHAMA",
       "guideUpdatedAt": "2026-06-28T03:24:09.000Z",
-      "updatedAt": "2026-12-06T10:14:12.767Z"
+      "updatedAt": "2026-12-06T18:44:12.997Z"
     },
     {
       "id": "month1-wonder-19-名古屋wonder+ladies-15:00-16:30",
@@ -618,7 +618,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+Ladies Nagoya",
       "guideUpdatedAt": "2026-06-28T03:17:20.000Z",
-      "updatedAt": "2026-12-06T10:14:12.767Z"
+      "updatedAt": "2026-12-06T18:44:12.997Z"
     },
     {
       "id": "month1-wonder-20-大宮wonder+-14:00-15:30",
@@ -655,7 +655,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+OMIYA",
       "guideUpdatedAt": "2026-08-11T15:46:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.767Z"
+      "updatedAt": "2026-12-06T18:44:12.998Z"
     },
     {
       "id": "month1-wonder-20-船橋wonder+best-15:00-16:30",
@@ -692,7 +692,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+CHIBA",
       "guideUpdatedAt": "2026-06-28T03:26:54.000Z",
-      "updatedAt": "2026-12-06T10:14:12.767Z"
+      "updatedAt": "2026-12-06T18:44:12.998Z"
     },
     {
       "id": "month1-wonder-20-銀座wonder+士業professional-19:30-21:00",
@@ -716,7 +716,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 Wonder+士業Professional",
       "guideUpdatedAt": "2026-11-08T14:06:57.000Z",
-      "updatedAt": "2026-12-06T10:14:12.768Z"
+      "updatedAt": "2026-12-06T18:44:12.998Z"
     },
     {
       "id": "month1-wonder-20-新宿wonder+freelance-19:30-21:00",
@@ -740,7 +740,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+Freelance",
       "guideUpdatedAt": "2026-11-08T14:07:32.000Z",
-      "updatedAt": "2026-12-06T10:14:12.768Z"
+      "updatedAt": "2026-12-06T18:44:12.999Z"
     },
     {
       "id": "month1-wonder-21-銀座wonder+leaders-12:30-14:00",
@@ -764,7 +764,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "銀座 Wonder+Leaders",
       "guideUpdatedAt": "2026-11-11T00:22:39.000Z",
-      "updatedAt": "2026-12-06T10:14:12.768Z"
+      "updatedAt": "2026-12-06T18:44:12.999Z"
     },
     {
       "id": "month1-wonder-21-銀座wonder+ladies-15:00-16:30",
@@ -788,7 +788,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+ Ladies",
       "guideUpdatedAt": "2026-10-21T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.768Z"
+      "updatedAt": "2026-12-06T18:44:13.000Z"
     },
     {
       "id": "month1-wonder-21-銀座wonder+entertainment-20:00-22:00",
@@ -825,7 +825,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+Entertainment",
       "guideUpdatedAt": "2026-07-03T23:39:42.000Z",
-      "updatedAt": "2026-12-06T10:14:12.768Z"
+      "updatedAt": "2026-12-06T18:44:13.000Z"
     },
     {
       "id": "month1-wonder-22-大阪wonder+ladies-14:30-16:00",
@@ -849,7 +849,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "大阪 LadiesWonder+",
       "guideUpdatedAt": "2026-11-17T00:40:57.000Z",
-      "updatedAt": "2026-12-06T10:14:12.769Z"
+      "updatedAt": "2026-12-06T18:44:13.000Z"
     },
     {
       "id": "month1-wonder-22-大阪wonder+sales-15:00-16:30",
@@ -873,7 +873,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "大阪 SalesWonder+",
       "guideUpdatedAt": "2026-11-17T00:42:45.000Z",
-      "updatedAt": "2026-12-06T10:14:12.769Z"
+      "updatedAt": "2026-12-06T18:44:13.000Z"
     },
     {
       "id": "month1-wonder-22-京都wonder+-19:30-21:00",
@@ -910,7 +910,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+KYOTO",
       "guideUpdatedAt": "2026-06-28T03:21:03.000Z",
-      "updatedAt": "2026-12-06T10:14:12.769Z"
+      "updatedAt": "2026-12-06T18:44:13.001Z"
     },
     {
       "id": "month1-wonder-22-神戸wonder+-19:30-21:00",
@@ -941,7 +941,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KOBE",
       "guideUpdatedAt": "2026-09-14T12:40:13.000Z",
-      "updatedAt": "2026-12-06T10:14:12.769Z"
+      "updatedAt": "2026-12-06T18:44:13.001Z"
     },
     {
       "id": "month1-wonder-23-銀座wonder+story-10:00-12:00",
@@ -971,7 +971,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+Story",
       "guideUpdatedAt": "2026-10-21T07:02:17.000Z",
-      "updatedAt": "2026-12-06T10:14:12.769Z"
+      "updatedAt": "2026-12-06T18:44:13.002Z"
     },
     {
       "id": "month1-wonder-23-大阪wonder+100人合コン-19:30-21:00",
@@ -995,7 +995,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "大阪100人合コン Wonder+",
       "guideUpdatedAt": "2026-11-08T14:07:53.000Z",
-      "updatedAt": "2026-12-06T10:14:12.770Z"
+      "updatedAt": "2026-12-06T18:44:13.002Z"
     },
     {
       "id": "month1-wonder-25-新宿wonder+hr（人材）-15:00-16:30",
@@ -1025,7 +1025,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+HR（人材）",
       "guideUpdatedAt": "2026-11-09T01:23:05.000Z",
-      "updatedAt": "2026-12-06T10:14:12.770Z"
+      "updatedAt": "2026-12-06T18:44:13.002Z"
     },
     {
       "id": "month1-wonder-25-新宿wonder+creators-19:30-21:00",
@@ -1034,22 +1034,22 @@
       "month": 1,
       "day": 25,
       "title": "新宿 Wonder+Creators",
-      "eventName": "新宿 Wonder+Creators",
+      "eventName": "[東京 / 新宿] Wonder+Creators　ワンダープラス・クリエイターズ＆サブカルチャーのビジネス交流会",
       "scheduleTitle": "新宿 Wonder+Creators",
       "scheduleMeta": "19:30-21:00",
       "venue": "新宿",
       "category": "wonder",
       "brand": "x:creators",
-      "body": "【案内文】\n\nこのイベントに紐づくDrive案内文章はまだ読み込まれていません。イベント案内共有フォームから案内本文を投稿してください。",
+      "body": "【案内文】\n\nWonder+Creators　ワンダープラス・クリエイターズ＆サブカルチャーのビジネス交流会のご案内✨\n\nこんにちは！イベント運営事務局です。\n\nTOKYO SHINJUKU\nWonder+ Creators\nサブカルチャー＆クリエイティブ\nビジネス交流会\n「好き」が、新しいビジネスになる。\nアニメ・ゲーム・漫画・コスプレ\nVTuber・YouTube・映像・CG・エンタメ\nクリエイターじゃなくても参加OK！\nプロ・アマチュア不問。おひとり参加・初参加大歓迎！\n東京・新宿でクリエイターがつながる異業種交流会\nWonder+ Creators（ワンダープラス・クリエイターズ）は、アニメ・ゲーム・漫画・映像制作・コスプレ・VTuberなど、サブカルチャーやクリエイティブ、エンターテインメント分野をテーマにしたビジネス交流会です。\n秋葉原や池袋に代表される日本のサブカルチャーを背景に、創る人、演じる人、発信する人、企画する人がジャンルを超えて交流。新しい仕事や共同制作、コラボレーションにつながる人脈を広げましょう。\nアニメが好き。ゲームが好き。\nそれだけでも参加できます！\n業界で働いていなくても、サブカルチャーやクリエイティブ分野に興味がある方なら大歓迎。これから活動を始めたい方や、好きなことを仕事につなげたい方もお気軽にご参加ください。\nどんな人が参加するの？\n◆ アニメ・漫画・デザイン・同人\nアニメーター、漫画家、イラストレーター、デザイナー、同人作家、二次創作活動者、キャラクター制作者など\n◆ ゲーム・CG・デジタル制作\nゲームクリエイター、ゲーム開発者、2D・3DCG制作者、Live2D制作者、eスポーツ関係者、生成AIクリエイターなど\n◆ YouTube・VTuber・SNS・配信\nYouTuber、VTuber、ライバー、インフルエンサー、TikToker、ストリーマー、ゲーム実況者、各種実況者、動画編集者など\n◆ コスプレ・芸能・エンタメ\nコスプレイヤー、俳優、演者、声優、モデル、アイドル、歌い手、踊り手、ボカロP、音楽制作者、芸能事務所関係者など\n◆ 映画・映像・舞台制作\n映画監督、ショートムービー監督、映像製作者、カメラマン、脚本家、舞台技術者、音響・照明技術者、プロデューサーなど\n◆ サブカルチャー関連ビジネス\n制作会社、IPビジネス、キャラクターグッズ、フィギュア制作、衣装制作、コンセプトカフェ、アニメショップ、イベント企画・運営など\n◆ サブカルやエンタメが好きな方\nアニメ好き、ゲーム好き、漫画好き、映画好き、コスプレ好き、推し活を楽しむ方、関連業界に興味がある方、クリエイター志望者など\n新しい仕事、新しい作品、新しい仲間。\n✔ クリエイター・エンタメ業界の人脈形成\n✔ 制作案件の受注・発注\n✔ 共同制作・コラボレーション相手探し\n✔ 自分の作品やSNS、活動内容のPR\n✔ 出演者・演者・制作メンバーの発掘\n✔ 副業・新規事業・業界情報の交換\nイラストレーターとVTuber、ゲーム制作者と声優、映画監督と俳優、YouTuberと動画編集者。異なる才能との出会いが、新しいプロジェクトにつながるかもしれません。\n堅苦しくない、カジュアルなビジネス交流会\nWonder+ Creatorsは、仕事や人脈づくり、情報交換を目的としたビジネス交流会です。スーツや名刺は必須ではありません。好きなジャンルや興味のある分野について話しながら、自然に交流を広げてください。\n\n📅 イベント概要\n■ 日時\n19:15 オープン｜19:30 スタート｜21:00 クローズ\n1月25日(月) 19:30〜21:00（受付 19:15〜）\n\n■ 会場\nコンファレンス東京\n東京都新宿区西新宿1-19-5新宿幸容ビル4階\n\n■ 参加費\n男性 3,000円 / 女性 3,000円\nドリンク付き\n\n■ 定員\n30名\n\n■ 参加条件\n年齢制限：20歳以上\n\n🚫 安心安全ポリシー（禁止事項）\n違法行為、過度な営業行為、ネットワークビジネス・マルチ商法・宗教勧誘不可\n※前日・当日のキャンセルは参加費の100%が発生いたします。\n\n皆様のご参加をスタッフ一同、心よりお待ちしております。",
       "materialUrl": "",
       "attachments": [],
-      "guideMatched": false,
+      "guideMatched": true,
       "guideLinked": false,
       "venueAdjusted": false,
-      "datetimeAdjusted": false,
-      "matchedGuideTitle": "",
-      "guideUpdatedAt": "",
-      "updatedAt": "2026-12-06T10:14:12.770Z"
+      "datetimeAdjusted": true,
+      "matchedGuideTitle": "[東京 / 新宿] Wonder+Creators　ワンダープラス・クリエイターズ＆サブカルチャーのビジネス交流会",
+      "guideUpdatedAt": "2026-12-06T18:44:12.984Z",
+      "updatedAt": "2026-12-06T18:44:13.003Z"
     },
     {
       "id": "month1-wonder-26-大阪wonder+leaders-13:00-14:30",
@@ -1079,7 +1079,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "大阪Wonder+Leaders",
       "guideUpdatedAt": "2026-10-21T12:19:36.000Z",
-      "updatedAt": "2026-12-06T10:14:12.770Z"
+      "updatedAt": "2026-12-06T18:44:13.003Z"
     },
     {
       "id": "month1-wonder-26-銀座wonder+ai＆tech-15:00-16:30",
@@ -1103,7 +1103,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+AI＆TECH",
       "guideUpdatedAt": "2026-11-22T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.770Z"
+      "updatedAt": "2026-12-06T18:44:13.003Z"
     },
     {
       "id": "month1-wonder-26-札幌wonder+-19:00-20:30",
@@ -1127,7 +1127,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "札幌 Wonder+",
       "guideUpdatedAt": "2026-11-01T13:52:53.000Z",
-      "updatedAt": "2026-12-06T10:14:12.770Z"
+      "updatedAt": "2026-12-06T18:44:13.003Z"
     },
     {
       "id": "month1-wonder-26-銀座wonder+alliance-19:30-21:00",
@@ -1157,7 +1157,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "銀座 Wonder+Alliance",
       "guideUpdatedAt": "2026-11-09T01:14:47.000Z",
-      "updatedAt": "2026-12-06T10:14:12.771Z"
+      "updatedAt": "2026-12-06T18:44:13.004Z"
     },
     {
       "id": "month1-wonder-26-名古屋wonder+leaders-19:30-21:00",
@@ -1187,7 +1187,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "名古屋Wonder+Leaders",
       "guideUpdatedAt": "2026-10-21T12:27:03.000Z",
-      "updatedAt": "2026-12-06T10:14:12.771Z"
+      "updatedAt": "2026-12-06T18:44:13.004Z"
     },
     {
       "id": "month1-wonder-27-新宿wonder+realestate-13:00-14:30",
@@ -1211,7 +1211,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "新宿 Wonder+RealEstate",
       "guideUpdatedAt": "2026-11-11T00:26:09.000Z",
-      "updatedAt": "2026-12-06T10:14:12.771Z"
+      "updatedAt": "2026-12-06T18:44:13.004Z"
     },
     {
       "id": "month1-wonder-27-高崎wonder+-15:00-16:30",
@@ -1248,7 +1248,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+TAKASAKI",
       "guideUpdatedAt": "2026-07-25T14:36:03.000Z",
-      "updatedAt": "2026-12-06T10:14:12.771Z"
+      "updatedAt": "2026-12-06T18:44:13.005Z"
     },
     {
       "id": "month1-wonder-27-新宿wonder+ses-15:00-16:30",
@@ -1278,7 +1278,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+SES",
       "guideUpdatedAt": "2026-11-09T01:18:15.000Z",
-      "updatedAt": "2026-12-06T10:14:12.771Z"
+      "updatedAt": "2026-12-06T18:44:13.005Z"
     },
     {
       "id": "month1-wonder-27-銀座wonder+cxo-19:30-21:00",
@@ -1315,7 +1315,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+CXO",
       "guideUpdatedAt": "2026-08-23T06:11:55.000Z",
-      "updatedAt": "2026-12-06T10:14:12.771Z"
+      "updatedAt": "2026-12-06T18:44:13.005Z"
     },
     {
       "id": "month1-wonder-28-新宿wonder+100-13:00-14:30",
@@ -1346,7 +1346,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+100",
       "guideUpdatedAt": "2026-11-03T14:07:41.000Z",
-      "updatedAt": "2026-12-06T10:14:12.772Z"
+      "updatedAt": "2026-12-06T18:44:13.006Z"
     },
     {
       "id": "month1-wonder-28-新宿wonder+100-15:00-16:30",
@@ -1377,7 +1377,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+100",
       "guideUpdatedAt": "2026-11-03T14:07:41.000Z",
-      "updatedAt": "2026-12-06T10:14:12.772Z"
+      "updatedAt": "2026-12-06T18:44:13.006Z"
     },
     {
       "id": "month1-wonder-28-新宿wonder+spiritual-19:30-21:00",
@@ -1386,22 +1386,22 @@
       "month": 1,
       "day": 28,
       "title": "新宿 Wonder+Spiritual",
-      "eventName": "[東京 / 新宿] Wonder+100 SHINJUKU「大型異業種交流会」100人の参加者とつながろう！🉐セットチケット",
+      "eventName": "[東京 / 新宿] Wonder+SpiritualMarche　（ワンダープラス・スピリチュアル・マルシェ）占い・鑑定ビジネスの交流＆体験会",
       "scheduleTitle": "新宿 Wonder+Spiritual",
       "scheduleMeta": "19:30-21:00",
       "venue": "新宿",
       "category": "wonder",
       "brand": "x:spiritual",
-      "body": "【案内文】\n\nWonder+100 SHINJUKU「大型異業種交流会」100人の参加者とつながろう！🉐セットチケットのご案内✨\n\nこんにちは！イベント運営事務局です。\n\n新宿最大級！毎回100名前後が集まる\n「Wonder+100」異業種交流会【1＆２部両方参加できる】\nあなたに必要なのは友達じゃない。\nビジネスを加速させる「仲間」だ。\n東京・新宿で開催するWonder+100は、毎回100名前後が集まる大型の異業種交流会・ビジネス交流会です。\n「もっと多くの人と出会いたい」\n「仕事につながる仲間や協業パートナーを見つけたい」\n「普段の仕事だけでは出会えない業界の人と話してみたい」\nそんな方に向けて開催しているのが、東京・新宿のWonder+100です。\n法人経営者、会社員、スタートアップ、個人事業主、フリーランス、士業、クリエイター、営業職、マーケティング関係者など、毎回さまざまな業界・職種の方が集まっています。\n一般的な少人数のビジネス交流会とは異なり、参加人数が多いため、\n一度の参加で幅広い業種・職種の方と交流できることがWonder+100の大きな特徴です。\n東京・新宿で100名前後が集まる大型異業種交流会\nWonder+100は、東京で開催しているWonder+の中でも特に規模の大きな異業種交流会です。\n\n📅 イベント概要\n■ 日時\n19:15 オープン｜19:30 スタート｜21:00 クローズ\n1月28日(木) 19:30〜21:00（受付 19:15〜）\n\n■ 会場\nコンファレンス東京\n東京都新宿区西新宿1-19-5新宿幸容ビル4階\n\n■ 参加費\n男性 4,500円 / 女性 4,500円\nドリンク付き\n\n■ 定員\n100名\n\n■ 参加条件\n年齢制限：20歳以上\n\n🚫 安心安全ポリシー（禁止事項）\n違法行為、宗教勧誘、MLM勧誘、過度な勧誘行為\n※前日・当日のキャンセルは参加費の100%が発生いたします。\n\n皆様のご参加をスタッフ一同、心よりお待ちしております。",
+      "body": "【案内文】\n\nWonder+SpiritualMarche　（ワンダープラス・スピリチュアル・マルシェ）占い・鑑定ビジネスの交流＆体験会のご案内✨\n\nこんにちは！イベント運営事務局です。\n\nTOKYO SHINJUKU\nWonder+\nSpiritual Marche\nスピリチュアルマルシェ\n占い・鑑定体験＆ビジネス交流会\n知る。体験する。つながる。\n東洋と西洋、伝統と現代。\n多彩な知識と専門性が交わる場所。\n占い・タロット・占星術・手相・顔相\n姓名判断・動物占い・MBTI・心理学・統計学\n神社巡り・オーラ・ヒーリング・天然石\n占う人も、占ってほしい人も大歓迎！\n男性も女性も参加OK！\nおひとり参加・初参加大歓迎！\n東京・新宿で開催するスピリチュアルマルシェ\nWonder+ Spiritual Marche（ワンダープラス・スピリチュアルマルシェ）は、占い・鑑定・ヒーリングなどの体験と、専門家同士のビジネス交流を組み合わせた新しいスタイルの交流イベントです。\n占い師や鑑定士、ヒーラー、セラピストなどの活動者と、占いや鑑定を受けたい方が出会う場所。そして、異なる専門分野で活動する方々が、人脈形成や情報交換を通じて、新しい仕事や共同企画の可能性を広げる場所です。\n2つのイベントコンテンツ\n① 占い・鑑定・ヒーリング体験\nタロット、手相、占星術、姓名判断、動物占い、オーラリーディングなど、多彩な占術や鑑定、体験サービスを通じて、自分に合った専門家との出会いを楽しめます。\n占い・鑑定を提供される方へ\n1人当たり約10分間でできるエッセンス版（無料の簡易版）で占い・鑑定・体験のパッケージをご用意ください。\n募集定員：最大10名\n内容はご自身の専門分野や鑑定方法、活動スタイルに合わせて設定していただけます。\n＊長テーブルとイスをお一人に付き１ブースご用意します。（180cm×45cm）\n＊提供者になったり、受ける側になったりすることもできます。\n＊ブース費用は参加費に含まれていますので追加費用などはかかりません。\n＊このエッセンス版では占い・鑑定代等を参加者から受け取ることはできません。\n◆\n占い・鑑定を受けたい方へ\nお一人につき10分間程度で気になる占いや鑑定などを簡易体験。\n募集定員：最大10名\nブースを回っていろいろな体験を無料ですることができます。簡易版での提供の為、本格的な体験は別途別日程で各自調整ください。事務局側では関知をいたしません。\n＊体験費用は参加費に含まれていますので参加費用などはかかりません。\n② 専門家同士のビジネス交流\n占い師、鑑定士、ヒーラー、セラピストなど、異なる分野で活動する方々とのビジネス交流もお楽しみいただけます。\n✔ 同業者・関連業界の人脈形成\n✔ 占術や専門分野に関する情報交換\n✔ お客様の相互紹介・業務提携\n✔ マルシェやイベントの共同企画や出展者の募集活動\n✔ 自分のサービスや活動内容のPR\n✔ 副業・独立・開業の情報交換\n参加対象・占い＆鑑定ジャンル\n◆ 東洋占術・風水・開運\n四柱推命、算命学、九星気学、易学、紫微斗数、宿曜占星術、陰陽五行、風水、家相、方位鑑定など\n◆ 西洋占術・カードリーディング\n西洋占星術、ホロスコープ、タロット占い、オラクルカード、数秘術、ルーン占いなど\n◆ 手相・顔相・姓名鑑定\n手相占い、手相鑑定、顔相鑑定、人相学、姓名判断、姓名判定、姓名鑑定など\n◆ 個性分析・性格タイプ・自己理解\n動物占い、個性心理學、MBTI、エニアグラム、性格タイプ分析、自己理解に関する各種メソッドなど\n◆ 心理学・統計学・人間理解\n\n📅 イベント概要\n■ 日時\n19:15 オープン｜19:30 スタート｜21:00 クローズ\n1月28日(木) 19:30〜21:00（受付 19:15〜）\n\n■ 会場\nコンファレンス東京\n東京都新宿区西新宿1-19-5新宿幸容ビル4階\n\n■ 参加費\n男性 3,000円 / 女性 3,000円\nドリンク付き\n\n■ 定員\n30名\n\n■ 参加条件\n年齢制限：20歳以上\n\n🚫 安心安全ポリシー（禁止事項）\n違法行為、過度な営業行為、ネットワークビジネス・マルチ商法・宗教勧誘不可\n※前日・当日のキャンセルは参加費の100%が発生いたします。\n\n皆様のご参加をスタッフ一同、心よりお待ちしております。",
       "materialUrl": "",
       "attachments": [],
       "guideMatched": true,
       "guideLinked": false,
       "venueAdjusted": false,
       "datetimeAdjusted": true,
-      "matchedGuideTitle": "[東京 / 新宿] Wonder+100 SHINJUKU「大型異業種交流会」100人の参加者とつながろう！🉐セットチケット",
-      "guideUpdatedAt": "2026-12-06T10:14:12.759Z",
-      "updatedAt": "2026-12-06T10:14:12.772Z"
+      "matchedGuideTitle": "[東京 / 新宿] Wonder+SpiritualMarche　（ワンダープラス・スピリチュアル・マルシェ）占い・鑑定ビジネスの交流＆体験会",
+      "guideUpdatedAt": "2026-12-06T18:44:12.984Z",
+      "updatedAt": "2026-12-06T18:44:13.006Z"
     },
     {
       "id": "month1-wonder-29-横浜1on1wonder+-15:00-16:00",
@@ -1425,7 +1425,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+ 1on1",
       "guideUpdatedAt": "2026-10-06T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.772Z"
+      "updatedAt": "2026-12-06T18:44:13.006Z"
     },
     {
       "id": "month6-wonder-30-北九州wonder+-13:00-14:30",
@@ -1462,7 +1462,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KITAKYUSYU",
       "guideUpdatedAt": "2026-06-26T00:25:40.000Z",
-      "updatedAt": "2026-12-06T10:14:12.772Z"
+      "updatedAt": "2026-12-06T18:44:13.007Z"
     },
     {
       "id": "month7-wonder-1-熊本wonder+-13:00-14:30",
@@ -1499,7 +1499,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KUMAMOTO",
       "guideUpdatedAt": "2026-07-07T00:59:27.000Z",
-      "updatedAt": "2026-12-06T10:14:12.772Z"
+      "updatedAt": "2026-12-06T18:44:13.007Z"
     },
     {
       "id": "month7-wonder-2-銀座wonder+-15:30-17:30",
@@ -1523,7 +1523,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "",
       "guideUpdatedAt": "",
-      "updatedAt": "2026-12-06T10:14:12.772Z"
+      "updatedAt": "2026-12-06T18:44:13.007Z"
     },
     {
       "id": "month7-wonder-7-郡山wonder+-13:00-14:30",
@@ -1560,7 +1560,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KORIYAMA",
       "guideUpdatedAt": "2026-07-07T01:08:06.000Z",
-      "updatedAt": "2026-12-06T10:14:12.772Z"
+      "updatedAt": "2026-12-06T18:44:13.007Z"
     },
     {
       "id": "month7-wonder-7-仙台wonder+-13:00-14:30",
@@ -1597,7 +1597,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+SENDAI",
       "guideUpdatedAt": "2026-07-07T01:09:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.773Z"
+      "updatedAt": "2026-12-06T18:44:13.007Z"
     },
     {
       "id": "month7-wonder-8-新潟wonder+-13:00-14:30",
@@ -1621,7 +1621,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "",
       "guideUpdatedAt": "",
-      "updatedAt": "2026-12-06T10:14:12.773Z"
+      "updatedAt": "2026-12-06T18:44:13.007Z"
     },
     {
       "id": "month7-wonder-10-銀座+leaderswonder+-12:30-14:30",
@@ -1645,7 +1645,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 Wonder+Leaders",
       "guideUpdatedAt": "2026-11-11T00:22:39.000Z",
-      "updatedAt": "2026-12-06T10:14:12.773Z"
+      "updatedAt": "2026-12-06T18:44:13.008Z"
     },
     {
       "id": "month7-wonder-10-銀座+ladieswonder+-15:00-16:30",
@@ -1669,7 +1669,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+ Ladies",
       "guideUpdatedAt": "2026-10-21T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.773Z"
+      "updatedAt": "2026-12-06T18:44:13.008Z"
     },
     {
       "id": "month7-wonder-13-広島wonder+-13:00-14:30",
@@ -1706,7 +1706,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+HIROSHIMA",
       "guideUpdatedAt": "2026-06-28T01:41:17.000Z",
-      "updatedAt": "2026-12-06T10:14:12.773Z"
+      "updatedAt": "2026-12-06T18:44:13.008Z"
     },
     {
       "id": "month7-wonder-13-名古屋+ladieswonder+-13:00-14:30",
@@ -1743,7 +1743,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+Ladies Nagoya",
       "guideUpdatedAt": "2026-06-28T03:17:20.000Z",
-      "updatedAt": "2026-12-06T10:14:12.773Z"
+      "updatedAt": "2026-12-06T18:44:13.008Z"
     },
     {
       "id": "month7-wonder-13-神戸wonder+-19:30-21:00",
@@ -1774,7 +1774,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KOBE",
       "guideUpdatedAt": "2026-09-14T12:40:13.000Z",
-      "updatedAt": "2026-12-06T10:14:12.773Z"
+      "updatedAt": "2026-12-06T18:44:13.009Z"
     },
     {
       "id": "month7-wonder-14-京都wonder+-15:00-16:30",
@@ -1811,7 +1811,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+KYOTO",
       "guideUpdatedAt": "2026-06-28T03:21:03.000Z",
-      "updatedAt": "2026-12-06T10:14:12.774Z"
+      "updatedAt": "2026-12-06T18:44:13.009Z"
     },
     {
       "id": "month7-wonder-16-横浜wonder+-15:00-16:30",
@@ -1848,7 +1848,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+YOKOHAMA",
       "guideUpdatedAt": "2026-06-28T03:24:09.000Z",
-      "updatedAt": "2026-12-06T10:14:12.774Z"
+      "updatedAt": "2026-12-06T18:44:13.009Z"
     },
     {
       "id": "month7-wonder-16-銀座+entertainmentwonder+-15:00-16:30",
@@ -1885,7 +1885,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+Entertainment",
       "guideUpdatedAt": "2026-07-03T23:39:42.000Z",
-      "updatedAt": "2026-12-06T10:14:12.774Z"
+      "updatedAt": "2026-12-06T18:44:13.009Z"
     },
     {
       "id": "month7-wonder-16-船橋wonder+-15:00-16:30",
@@ -1922,7 +1922,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+CHIBA",
       "guideUpdatedAt": "2026-06-28T03:26:54.000Z",
-      "updatedAt": "2026-12-06T10:14:12.774Z"
+      "updatedAt": "2026-12-06T18:44:13.010Z"
     },
     {
       "id": "month7-wonder-21-浜松wonder+-14:00-15:30",
@@ -1946,7 +1946,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "浜松 Wonder+",
       "guideUpdatedAt": "2026-11-08T14:06:32.000Z",
-      "updatedAt": "2026-12-06T10:14:12.775Z"
+      "updatedAt": "2026-12-06T18:44:13.010Z"
     },
     {
       "id": "month7-wonder-21-名古屋wonder+-14:00-15:30",
@@ -1983,7 +1983,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+NAGOYA",
       "guideUpdatedAt": "2026-06-28T03:50:40.000Z",
-      "updatedAt": "2026-12-06T10:14:12.775Z"
+      "updatedAt": "2026-12-06T18:44:13.010Z"
     },
     {
       "id": "month7-wonder-22-大阪wonder+-13:00-14:30",
@@ -2020,7 +2020,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+OSAKA",
       "guideUpdatedAt": "2026-06-28T04:13:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.775Z"
+      "updatedAt": "2026-12-06T18:44:13.010Z"
     },
     {
       "id": "month7-wonder-23-銀座+cxowonder+-19:30-21:30",
@@ -2057,7 +2057,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+CXO",
       "guideUpdatedAt": "2026-08-23T06:11:55.000Z",
-      "updatedAt": "2026-12-06T10:14:12.775Z"
+      "updatedAt": "2026-12-06T18:44:13.010Z"
     },
     {
       "id": "month7-wonder-27-静岡wonder+-13:00-14:30",
@@ -2094,7 +2094,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+SHIZUOKA",
       "guideUpdatedAt": "2026-06-28T03:54:08.000Z",
-      "updatedAt": "2026-12-06T10:14:12.775Z"
+      "updatedAt": "2026-12-06T18:44:13.010Z"
     },
     {
       "id": "month7-wonder-27-前橋wonder+-19:30-21:00/追加（高崎ではなく前橋で開催）",
@@ -2131,7 +2131,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+MAEBASHI",
       "guideUpdatedAt": "2026-06-28T03:59:49.000Z",
-      "updatedAt": "2026-12-06T10:14:12.776Z"
+      "updatedAt": "2026-12-06T18:44:13.011Z"
     },
     {
       "id": "month7-wonder-28-銀座+gravitywonder+-19:30-21:00",
@@ -2155,7 +2155,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 +GravityWonder+",
       "guideUpdatedAt": "2026-11-17T00:40:16.000Z",
-      "updatedAt": "2026-12-06T10:14:12.776Z"
+      "updatedAt": "2026-12-06T18:44:13.011Z"
     },
     {
       "id": "month7-wonder-28-福岡wonder+-19:30-21:00/高杉+現地スタッフ運営",
@@ -2192,7 +2192,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+FUKUOKA",
       "guideUpdatedAt": "2026-08-09T13:41:54.000Z",
-      "updatedAt": "2026-12-06T10:14:12.776Z"
+      "updatedAt": "2026-12-06T18:44:13.011Z"
     },
     {
       "id": "month7-wonder-29-銀座+beautywonder+-13:00-14:30",
@@ -2223,7 +2223,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+Beauty",
       "guideUpdatedAt": "2026-09-23T07:48:47.000Z",
-      "updatedAt": "2026-12-06T10:14:12.776Z"
+      "updatedAt": "2026-12-06T18:44:13.012Z"
     },
     {
       "id": "month7-wonder-29-熊本wonder+-13:00-14:30/高杉+現地スタッフ運営",
@@ -2260,7 +2260,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KUMAMOTO",
       "guideUpdatedAt": "2026-07-07T00:59:27.000Z",
-      "updatedAt": "2026-12-06T10:14:12.776Z"
+      "updatedAt": "2026-12-06T18:44:13.012Z"
     },
     {
       "id": "month7-wonder-30-新宿+100wonder+-13:00-14:30",
@@ -2291,7 +2291,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+100",
       "guideUpdatedAt": "2026-11-03T14:07:41.000Z",
-      "updatedAt": "2026-12-06T10:14:12.777Z"
+      "updatedAt": "2026-12-06T18:44:13.012Z"
     },
     {
       "id": "month8-wonder-4-福島wonder+-15:00-16:30/新規開催＊会場未定",
@@ -2328,7 +2328,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+FUKUSHIM",
       "guideUpdatedAt": "2026-08-04T01:49:05.000Z",
-      "updatedAt": "2026-12-06T10:14:12.777Z"
+      "updatedAt": "2026-12-06T18:44:13.012Z"
     },
     {
       "id": "month8-wonder-4-仙台wonder+-19:30-21:00",
@@ -2365,7 +2365,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+SENDAI",
       "guideUpdatedAt": "2026-07-07T01:09:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.777Z"
+      "updatedAt": "2026-12-06T18:44:13.012Z"
     },
     {
       "id": "month8-wonder-5-新潟wonder+-13:00-14:30",
@@ -2389,7 +2389,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "",
       "guideUpdatedAt": "",
-      "updatedAt": "2026-12-06T10:14:12.777Z"
+      "updatedAt": "2026-12-06T18:44:13.012Z"
     },
     {
       "id": "month8-wonder-5-名古屋wonder+ladies-15:00-16:30",
@@ -2426,7 +2426,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+Ladies Nagoya",
       "guideUpdatedAt": "2026-06-28T03:17:20.000Z",
-      "updatedAt": "2026-12-06T10:14:12.777Z"
+      "updatedAt": "2026-12-06T18:44:13.012Z"
     },
     {
       "id": "month8-wonder-6-新宿wonder+leaders-12:30-14:00",
@@ -2450,7 +2450,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "新宿 Wonder+Leaders",
       "guideUpdatedAt": "2026-11-11T00:21:53.000Z",
-      "updatedAt": "2026-12-06T10:14:12.777Z"
+      "updatedAt": "2026-12-06T18:44:13.013Z"
     },
     {
       "id": "month8-wonder-6-新宿wonder+ladies-15:00-16:30",
@@ -2474,7 +2474,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+ Ladies",
       "guideUpdatedAt": "2026-10-21T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.777Z"
+      "updatedAt": "2026-12-06T18:44:13.013Z"
     },
     {
       "id": "month8-wonder-10-銀座wonder+story-15:30-17:30",
@@ -2504,7 +2504,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+Story",
       "guideUpdatedAt": "2026-10-21T07:02:17.000Z",
-      "updatedAt": "2026-12-06T10:14:12.778Z"
+      "updatedAt": "2026-12-06T18:44:13.013Z"
     },
     {
       "id": "month8-wonder-10-銀座wonder+gravity-19:30-21:30",
@@ -2528,7 +2528,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 +GravityWonder+",
       "guideUpdatedAt": "2026-11-17T00:40:16.000Z",
-      "updatedAt": "2026-12-06T10:14:12.778Z"
+      "updatedAt": "2026-12-06T18:44:13.014Z"
     },
     {
       "id": "month8-wonder-17-静岡wonder+-13:00-14:30",
@@ -2565,7 +2565,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+SHIZUOKA",
       "guideUpdatedAt": "2026-06-28T03:54:08.000Z",
-      "updatedAt": "2026-12-06T10:14:12.779Z"
+      "updatedAt": "2026-12-06T18:44:13.014Z"
     },
     {
       "id": "month8-wonder-17-名古屋wonder+-19:30-21:00",
@@ -2602,7 +2602,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+NAGOYA",
       "guideUpdatedAt": "2026-06-28T03:50:40.000Z",
-      "updatedAt": "2026-12-06T10:14:12.779Z"
+      "updatedAt": "2026-12-06T18:44:13.014Z"
     },
     {
       "id": "month8-wonder-18-大阪wonder+-13:00-14:30",
@@ -2639,7 +2639,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+OSAKA",
       "guideUpdatedAt": "2026-06-28T04:13:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.779Z"
+      "updatedAt": "2026-12-06T18:44:13.014Z"
     },
     {
       "id": "month8-wonder-18-高崎wonder+-15:00-16:30/会場はlabiへ戻り",
@@ -2676,7 +2676,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+TAKASAKI",
       "guideUpdatedAt": "2026-07-25T14:36:03.000Z",
-      "updatedAt": "2026-12-06T10:14:12.779Z"
+      "updatedAt": "2026-12-06T18:44:13.015Z"
     },
     {
       "id": "month8-wonder-19-銀座wonder+alliance-19:30-21:00",
@@ -2706,7 +2706,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "銀座 Wonder+Alliance",
       "guideUpdatedAt": "2026-11-09T01:14:47.000Z",
-      "updatedAt": "2026-12-06T10:14:12.780Z"
+      "updatedAt": "2026-12-06T18:44:13.015Z"
     },
     {
       "id": "month8-wonder-20-横浜wonder+-15:00-16:30",
@@ -2743,7 +2743,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+YOKOHAMA",
       "guideUpdatedAt": "2026-06-28T03:24:09.000Z",
-      "updatedAt": "2026-12-06T10:14:12.780Z"
+      "updatedAt": "2026-12-06T18:44:13.015Z"
     },
     {
       "id": "month8-wonder-20-船橋wonder+-15:00-16:30",
@@ -2780,7 +2780,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+CHIBA",
       "guideUpdatedAt": "2026-06-28T03:26:54.000Z",
-      "updatedAt": "2026-12-06T10:14:12.780Z"
+      "updatedAt": "2026-12-06T18:44:13.015Z"
     },
     {
       "id": "month8-wonder-20-銀座wonder+entertainment-20:00-22:00",
@@ -2817,7 +2817,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+Entertainment",
       "guideUpdatedAt": "2026-07-03T23:39:42.000Z",
-      "updatedAt": "2026-12-06T10:14:12.780Z"
+      "updatedAt": "2026-12-06T18:44:13.015Z"
     },
     {
       "id": "month8-wonder-21-宇都宮wonder+-15:00-16:30/新規開催",
@@ -2854,7 +2854,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+UTUNOMIYA",
       "guideUpdatedAt": "2026-08-09T13:20:44.000Z",
-      "updatedAt": "2026-12-06T10:14:12.780Z"
+      "updatedAt": "2026-12-06T18:44:13.015Z"
     },
     {
       "id": "month8-wonder-25-熊本wonder+-13:00-14:30",
@@ -2891,7 +2891,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KUMAMOTO",
       "guideUpdatedAt": "2026-07-07T00:59:27.000Z",
-      "updatedAt": "2026-12-06T10:14:12.781Z"
+      "updatedAt": "2026-12-06T18:44:13.016Z"
     },
     {
       "id": "month8-wonder-25-福岡wonder+-19:30-21:00",
@@ -2928,7 +2928,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+FUKUOKA",
       "guideUpdatedAt": "2026-08-09T13:41:54.000Z",
-      "updatedAt": "2026-12-06T10:14:12.781Z"
+      "updatedAt": "2026-12-06T18:44:13.016Z"
     },
     {
       "id": "month8-wonder-26-広島wonder+-13:00-14:30",
@@ -2965,7 +2965,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+HIROSHIMA",
       "guideUpdatedAt": "2026-06-28T01:41:17.000Z",
-      "updatedAt": "2026-12-06T10:14:12.781Z"
+      "updatedAt": "2026-12-06T18:44:13.016Z"
     },
     {
       "id": "month8-wonder-26-札幌wonder+-19:00-21:00",
@@ -2989,7 +2989,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "札幌 Wonder+",
       "guideUpdatedAt": "2026-11-01T13:52:53.000Z",
-      "updatedAt": "2026-12-06T10:14:12.781Z"
+      "updatedAt": "2026-12-06T18:44:13.016Z"
     },
     {
       "id": "month8-wonder-26-岡山wonder+-19:30-21:00/会場変更あり",
@@ -3026,7 +3026,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+OKAYAMA",
       "guideUpdatedAt": "2026-09-10T08:32:24.000Z",
-      "updatedAt": "2026-12-06T10:14:12.781Z"
+      "updatedAt": "2026-12-06T18:44:13.016Z"
     },
     {
       "id": "month8-wonder-27-銀座wonder+beauty-15:00-16:30",
@@ -3057,7 +3057,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+Beauty",
       "guideUpdatedAt": "2026-09-23T07:48:47.000Z",
-      "updatedAt": "2026-12-06T10:14:12.782Z"
+      "updatedAt": "2026-12-06T18:44:13.016Z"
     },
     {
       "id": "month8-wonder-27-銀座wonder+cxo-19:30-21:30",
@@ -3094,7 +3094,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+CXO",
       "guideUpdatedAt": "2026-08-23T06:11:55.000Z",
-      "updatedAt": "2026-12-06T10:14:12.782Z"
+      "updatedAt": "2026-12-06T18:44:13.017Z"
     },
     {
       "id": "month8-wonder-28-新宿+100wonder+-13:00-14:30",
@@ -3125,7 +3125,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+100",
       "guideUpdatedAt": "2026-11-03T14:07:41.000Z",
-      "updatedAt": "2026-12-06T10:14:12.782Z"
+      "updatedAt": "2026-12-06T18:44:13.017Z"
     },
     {
       "id": "month9-wonder-2-金沢wonder+-14:00-15:30",
@@ -3162,7 +3162,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+KANAZAWA",
       "guideUpdatedAt": "2026-08-04T01:59:36.000Z",
-      "updatedAt": "2026-12-06T10:14:12.782Z"
+      "updatedAt": "2026-12-06T18:44:13.017Z"
     },
     {
       "id": "month9-wonder-3-名古屋wonder+-13:00-14:30",
@@ -3199,7 +3199,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+NAGOYA",
       "guideUpdatedAt": "2026-06-28T03:50:40.000Z",
-      "updatedAt": "2026-12-06T10:14:12.782Z"
+      "updatedAt": "2026-12-06T18:44:13.017Z"
     },
     {
       "id": "month9-wonder-3-銀座wonder+alliance-19:30-21:00",
@@ -3229,7 +3229,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "銀座 Wonder+Alliance",
       "guideUpdatedAt": "2026-11-09T01:14:47.000Z",
-      "updatedAt": "2026-12-06T10:14:12.783Z"
+      "updatedAt": "2026-12-06T18:44:13.017Z"
     },
     {
       "id": "month9-wonder-3-大阪wonder+-20:00-22:00",
@@ -3266,7 +3266,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+OSAKA",
       "guideUpdatedAt": "2026-06-28T04:13:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.783Z"
+      "updatedAt": "2026-12-06T18:44:13.018Z"
     },
     {
       "id": "month9-wonder-4-横浜wonder+-15:00-16:00",
@@ -3303,7 +3303,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+YOKOHAMA",
       "guideUpdatedAt": "2026-06-28T03:24:09.000Z",
-      "updatedAt": "2026-12-06T10:14:12.783Z"
+      "updatedAt": "2026-12-06T18:44:13.018Z"
     },
     {
       "id": "month9-wonder-7-郡山wonder+-13:00-14:30",
@@ -3340,7 +3340,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KORIYAMA",
       "guideUpdatedAt": "2026-07-07T01:08:06.000Z",
-      "updatedAt": "2026-12-06T10:14:12.783Z"
+      "updatedAt": "2026-12-06T18:44:13.018Z"
     },
     {
       "id": "month9-wonder-7-仙台wonder+-19:30-21:00",
@@ -3377,7 +3377,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+SENDAI",
       "guideUpdatedAt": "2026-07-07T01:09:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.784Z"
+      "updatedAt": "2026-12-06T18:44:13.018Z"
     },
     {
       "id": "month9-wonder-8-新潟wonder+-13:00-14:30",
@@ -3401,7 +3401,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "",
       "guideUpdatedAt": "",
-      "updatedAt": "2026-12-06T10:14:12.784Z"
+      "updatedAt": "2026-12-06T18:44:13.018Z"
     },
     {
       "id": "month9-wonder-9-甲府wonder+-13:00-14:30",
@@ -3438,7 +3438,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KOFU",
       "guideUpdatedAt": "2026-08-11T15:50:03.000Z",
-      "updatedAt": "2026-12-06T10:14:12.784Z"
+      "updatedAt": "2026-12-06T18:44:13.019Z"
     },
     {
       "id": "month9-wonder-9-札幌wonder+-13:00-15:00",
@@ -3462,7 +3462,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "札幌 Wonder+",
       "guideUpdatedAt": "2026-11-01T13:52:53.000Z",
-      "updatedAt": "2026-12-06T10:14:12.784Z"
+      "updatedAt": "2026-12-06T18:44:13.019Z"
     },
     {
       "id": "month9-wonder-9-名古屋wonder+ladies-15:00-16:30",
@@ -3499,7 +3499,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+Ladies Nagoya",
       "guideUpdatedAt": "2026-06-28T03:17:20.000Z",
-      "updatedAt": "2026-12-06T10:14:12.784Z"
+      "updatedAt": "2026-12-06T18:44:13.019Z"
     },
     {
       "id": "month9-wonder-9-銀座wonder+story-15:30-17:30",
@@ -3529,7 +3529,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+Story",
       "guideUpdatedAt": "2026-10-21T07:02:17.000Z",
-      "updatedAt": "2026-12-06T10:14:12.785Z"
+      "updatedAt": "2026-12-06T18:44:13.019Z"
     },
     {
       "id": "month9-wonder-9-静岡wonder+-19:30-21:00",
@@ -3566,7 +3566,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+SHIZUOKA",
       "guideUpdatedAt": "2026-06-28T03:54:08.000Z",
-      "updatedAt": "2026-12-06T10:14:12.785Z"
+      "updatedAt": "2026-12-06T18:44:13.020Z"
     },
     {
       "id": "month9-wonder-10-銀座wonder+leaders-12:30-14:00",
@@ -3590,7 +3590,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "銀座 Wonder+Leaders",
       "guideUpdatedAt": "2026-11-11T00:22:39.000Z",
-      "updatedAt": "2026-12-06T10:14:12.785Z"
+      "updatedAt": "2026-12-06T18:44:13.020Z"
     },
     {
       "id": "month9-wonder-10-銀座wonder+ladies-15:00-16:30",
@@ -3614,7 +3614,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+ Ladies",
       "guideUpdatedAt": "2026-10-21T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.785Z"
+      "updatedAt": "2026-12-06T18:44:13.020Z"
     },
     {
       "id": "month9-wonder-10-銀座wonder+realestate-19:30-21:30",
@@ -3638,7 +3638,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 Wonder+RealEstate",
       "guideUpdatedAt": "2026-11-11T00:27:22.000Z",
-      "updatedAt": "2026-12-06T10:14:12.785Z"
+      "updatedAt": "2026-12-06T18:44:13.020Z"
     },
     {
       "id": "month9-wonder-11-横浜wonder+-15:00-16:00",
@@ -3675,7 +3675,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+YOKOHAMA",
       "guideUpdatedAt": "2026-06-28T03:24:09.000Z",
-      "updatedAt": "2026-12-06T10:14:12.786Z"
+      "updatedAt": "2026-12-06T18:44:13.021Z"
     },
     {
       "id": "month9-wonder-14-岡山wonder+-13:00-14:30",
@@ -3712,7 +3712,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+OKAYAMA",
       "guideUpdatedAt": "2026-09-10T08:32:24.000Z",
-      "updatedAt": "2026-12-06T10:14:12.786Z"
+      "updatedAt": "2026-12-06T18:44:13.021Z"
     },
     {
       "id": "month9-wonder-14-広島wonder+-13:00-14:30",
@@ -3749,7 +3749,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+HIROSHIMA",
       "guideUpdatedAt": "2026-06-28T01:41:17.000Z",
-      "updatedAt": "2026-12-06T10:14:12.786Z"
+      "updatedAt": "2026-12-06T18:44:13.021Z"
     },
     {
       "id": "month9-wonder-14-京都wonder+-19:30-21:00",
@@ -3786,7 +3786,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+KYOTO",
       "guideUpdatedAt": "2026-06-28T03:21:03.000Z",
-      "updatedAt": "2026-12-06T10:14:12.786Z"
+      "updatedAt": "2026-12-06T18:44:13.022Z"
     },
     {
       "id": "month9-wonder-14-神戸wonder+-19:30-21:00",
@@ -3817,7 +3817,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KOBE",
       "guideUpdatedAt": "2026-09-14T12:40:13.000Z",
-      "updatedAt": "2026-12-06T10:14:12.787Z"
+      "updatedAt": "2026-12-06T18:44:13.023Z"
     },
     {
       "id": "month9-wonder-15-大阪wonder+-13:00-14:30",
@@ -3854,7 +3854,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+OSAKA",
       "guideUpdatedAt": "2026-06-28T04:13:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.787Z"
+      "updatedAt": "2026-12-06T18:44:13.024Z"
     },
     {
       "id": "month9-wonder-15-浜松wonder+-19:30-21:00",
@@ -3878,7 +3878,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "浜松 Wonder+",
       "guideUpdatedAt": "2026-11-08T14:06:32.000Z",
-      "updatedAt": "2026-12-06T10:14:12.787Z"
+      "updatedAt": "2026-12-06T18:44:13.024Z"
     },
     {
       "id": "month9-wonder-15-名古屋wonder+-19:30-21:00",
@@ -3915,7 +3915,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+NAGOYA",
       "guideUpdatedAt": "2026-06-28T03:50:40.000Z",
-      "updatedAt": "2026-12-06T10:14:12.787Z"
+      "updatedAt": "2026-12-06T18:44:13.024Z"
     },
     {
       "id": "month9-wonder-16-大宮wonder+-13:00-14:30",
@@ -3952,7 +3952,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+OMIYA",
       "guideUpdatedAt": "2026-08-11T15:46:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.788Z"
+      "updatedAt": "2026-12-06T18:44:13.024Z"
     },
     {
       "id": "month9-wonder-16-高崎wonder+-15:00-16:30",
@@ -3989,7 +3989,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+TAKASAKI",
       "guideUpdatedAt": "2026-07-25T14:36:03.000Z",
-      "updatedAt": "2026-12-06T10:14:12.788Z"
+      "updatedAt": "2026-12-06T18:44:13.025Z"
     },
     {
       "id": "month9-wonder-16-銀座wonder+night-19:30-21:30",
@@ -4026,7 +4026,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+Night",
       "guideUpdatedAt": "2026-09-10T16:31:28.000Z",
-      "updatedAt": "2026-12-06T10:14:12.789Z"
+      "updatedAt": "2026-12-06T18:44:13.025Z"
     },
     {
       "id": "month9-wonder-17-横浜wonder+-15:00-16:30",
@@ -4063,7 +4063,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+YOKOHAMA",
       "guideUpdatedAt": "2026-06-28T03:24:09.000Z",
-      "updatedAt": "2026-12-06T10:14:12.789Z"
+      "updatedAt": "2026-12-06T18:44:13.025Z"
     },
     {
       "id": "month9-wonder-17-千葉wonder+-15:00-16:30",
@@ -4100,7 +4100,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+CHIBA",
       "guideUpdatedAt": "2026-06-28T03:26:54.000Z",
-      "updatedAt": "2026-12-06T10:14:12.789Z"
+      "updatedAt": "2026-12-06T18:44:13.025Z"
     },
     {
       "id": "month9-wonder-17-銀座wonder+entertainment-20:00-22:00",
@@ -4137,7 +4137,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+Entertainment",
       "guideUpdatedAt": "2026-07-03T23:39:42.000Z",
-      "updatedAt": "2026-12-06T10:14:12.789Z"
+      "updatedAt": "2026-12-06T18:44:13.025Z"
     },
     {
       "id": "month9-wonder-18-宇都宮wonder+-15:00-16:30",
@@ -4174,7 +4174,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+UTUNOMIYA",
       "guideUpdatedAt": "2026-08-09T13:20:44.000Z",
-      "updatedAt": "2026-12-06T10:14:12.789Z"
+      "updatedAt": "2026-12-06T18:44:13.026Z"
     },
     {
       "id": "month9-wonder-24-銀座wonder+beauty-15:00-16:30",
@@ -4205,7 +4205,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+Beauty",
       "guideUpdatedAt": "2026-09-23T07:48:47.000Z",
-      "updatedAt": "2026-12-06T10:14:12.789Z"
+      "updatedAt": "2026-12-06T18:44:13.026Z"
     },
     {
       "id": "month9-wonder-24-銀座+gravitywonder+-19:30-21:00",
@@ -4229,7 +4229,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 +GravityWonder+",
       "guideUpdatedAt": "2026-11-17T00:40:16.000Z",
-      "updatedAt": "2026-12-06T10:14:12.790Z"
+      "updatedAt": "2026-12-06T18:44:13.026Z"
     },
     {
       "id": "month9-wonder-25-新宿wonder+100-13:00-14:30",
@@ -4260,7 +4260,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+100",
       "guideUpdatedAt": "2026-11-03T14:07:41.000Z",
-      "updatedAt": "2026-12-06T10:14:12.790Z"
+      "updatedAt": "2026-12-06T18:44:13.026Z"
     },
     {
       "id": "month9-wonder-25-新宿wonder+100-15:00-16:30",
@@ -4291,7 +4291,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+100",
       "guideUpdatedAt": "2026-11-03T14:07:41.000Z",
-      "updatedAt": "2026-12-06T10:14:12.790Z"
+      "updatedAt": "2026-12-06T18:44:13.026Z"
     },
     {
       "id": "month9-wonder-28-熊本wonder+-13:00-14:30",
@@ -4328,7 +4328,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KUMAMOTO",
       "guideUpdatedAt": "2026-07-07T00:59:27.000Z",
-      "updatedAt": "2026-12-06T10:14:12.790Z"
+      "updatedAt": "2026-12-06T18:44:13.027Z"
     },
     {
       "id": "month9-wonder-28-大阪wonder+-13:00-14:30",
@@ -4365,7 +4365,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+OSAKA",
       "guideUpdatedAt": "2026-06-28T04:13:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.790Z"
+      "updatedAt": "2026-12-06T18:44:13.027Z"
     },
     {
       "id": "month9-wonder-28-福岡wonder+-19:30-21:00",
@@ -4402,7 +4402,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+FUKUOKA",
       "guideUpdatedAt": "2026-08-09T13:41:54.000Z",
-      "updatedAt": "2026-12-06T10:14:12.790Z"
+      "updatedAt": "2026-12-06T18:44:13.027Z"
     },
     {
       "id": "month9-wonder-28-名古屋wonder+-20:00-21:30",
@@ -4439,7 +4439,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+NAGOYA",
       "guideUpdatedAt": "2026-06-28T03:50:40.000Z",
-      "updatedAt": "2026-12-06T10:14:12.791Z"
+      "updatedAt": "2026-12-06T18:44:13.027Z"
     },
     {
       "id": "month9-wonder-29-北九州wonder+-14:00-15:30",
@@ -4476,7 +4476,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+KITAKYUSYU",
       "guideUpdatedAt": "2026-06-26T00:25:40.000Z",
-      "updatedAt": "2026-12-06T10:14:12.791Z"
+      "updatedAt": "2026-12-06T18:44:13.027Z"
     },
     {
       "id": "month9-wonder-29-横浜wonder+-19:30-21:00",
@@ -4513,7 +4513,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+YOKOHAMA",
       "guideUpdatedAt": "2026-06-28T03:24:09.000Z",
-      "updatedAt": "2026-12-06T10:14:12.791Z"
+      "updatedAt": "2026-12-06T18:44:13.027Z"
     },
     {
       "id": "month9-wonder-30-札幌wonder+-19:00-21:00",
@@ -4537,7 +4537,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "札幌 Wonder+",
       "guideUpdatedAt": "2026-11-01T13:52:53.000Z",
-      "updatedAt": "2026-12-06T10:14:12.791Z"
+      "updatedAt": "2026-12-06T18:44:13.027Z"
     },
     {
       "id": "month9-wonder-30-銀座wonder+cxo-19:30-21:30",
@@ -4574,7 +4574,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+CXO",
       "guideUpdatedAt": "2026-08-23T06:11:55.000Z",
-      "updatedAt": "2026-12-06T10:14:12.791Z"
+      "updatedAt": "2026-12-06T18:44:13.028Z"
     },
     {
       "id": "month10-wonder-1-銀座wonder+story-15:30-17:30",
@@ -4604,7 +4604,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+Story",
       "guideUpdatedAt": "2026-10-21T07:02:17.000Z",
-      "updatedAt": "2026-12-06T10:14:12.791Z"
+      "updatedAt": "2026-12-06T18:44:13.028Z"
     },
     {
       "id": "month10-wonder-1-銀座wonder+freelance-19:30-21:00",
@@ -4628,7 +4628,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 Wonder+Freelance",
       "guideUpdatedAt": "2026-10-21T12:33:37.000Z",
-      "updatedAt": "2026-12-06T10:14:12.792Z"
+      "updatedAt": "2026-12-06T18:44:13.028Z"
     },
     {
       "id": "month10-wonder-5-甲府wonder+-13:00-14:30",
@@ -4665,7 +4665,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KOFU",
       "guideUpdatedAt": "2026-08-11T15:50:03.000Z",
-      "updatedAt": "2026-12-06T10:14:12.792Z"
+      "updatedAt": "2026-12-06T18:44:13.028Z"
     },
     {
       "id": "month10-wonder-5-静岡wonder+-19:30-21:00",
@@ -4702,7 +4702,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+SHIZUOKA",
       "guideUpdatedAt": "2026-06-28T03:54:08.000Z",
-      "updatedAt": "2026-12-06T10:14:12.792Z"
+      "updatedAt": "2026-12-06T18:44:13.028Z"
     },
     {
       "id": "month10-wonder-7-名古屋wonder+ladies-15:00-16:30",
@@ -4739,7 +4739,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+Ladies Nagoya",
       "guideUpdatedAt": "2026-06-28T03:17:20.000Z",
-      "updatedAt": "2026-12-06T10:14:12.792Z"
+      "updatedAt": "2026-12-06T18:44:13.028Z"
     },
     {
       "id": "month10-wonder-8-新宿wonder+leaders-12:30-14:00",
@@ -4763,7 +4763,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "新宿 Wonder+Leaders",
       "guideUpdatedAt": "2026-11-11T00:21:53.000Z",
-      "updatedAt": "2026-12-06T10:14:12.792Z"
+      "updatedAt": "2026-12-06T18:44:13.029Z"
     },
     {
       "id": "month10-wonder-8-新宿wonder+ladies-15:00-16:30",
@@ -4787,7 +4787,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+Ladies",
       "guideUpdatedAt": "2026-11-11T00:20:04.000Z",
-      "updatedAt": "2026-12-06T10:14:12.792Z"
+      "updatedAt": "2026-12-06T18:44:13.029Z"
     },
     {
       "id": "month10-wonder-8-前橋wonder+-19:30-21:00",
@@ -4824,7 +4824,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+MAEBASHI",
       "guideUpdatedAt": "2026-06-28T03:59:49.000Z",
-      "updatedAt": "2026-12-06T10:14:12.793Z"
+      "updatedAt": "2026-12-06T18:44:13.029Z"
     },
     {
       "id": "month10-wonder-8-新宿wonder+realestate-19:30-21:30",
@@ -4848,7 +4848,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+RealEstate",
       "guideUpdatedAt": "2026-11-11T00:26:09.000Z",
-      "updatedAt": "2026-12-06T10:14:12.793Z"
+      "updatedAt": "2026-12-06T18:44:13.029Z"
     },
     {
       "id": "month10-wonder-9-横浜横浜1on1wonder+-15:00-16:00",
@@ -4872,7 +4872,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+ 1on1",
       "guideUpdatedAt": "2026-10-06T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.793Z"
+      "updatedAt": "2026-12-06T18:44:13.029Z"
     },
     {
       "id": "month10-wonder-13-仙台wonder+-13:00-14:30",
@@ -4909,7 +4909,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+SENDAI",
       "guideUpdatedAt": "2026-07-07T01:09:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.793Z"
+      "updatedAt": "2026-12-06T18:44:13.030Z"
     },
     {
       "id": "month10-wonder-13-宇都宮wonder+-19:30-21:00",
@@ -4946,7 +4946,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+UTUNOMIYA",
       "guideUpdatedAt": "2026-08-09T13:20:44.000Z",
-      "updatedAt": "2026-12-06T10:14:12.793Z"
+      "updatedAt": "2026-12-06T18:44:13.030Z"
     },
     {
       "id": "month10-wonder-13-銀座wonder+gravity-19:30-21:00",
@@ -4970,7 +4970,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 +GravityWonder+",
       "guideUpdatedAt": "2026-11-17T00:40:16.000Z",
-      "updatedAt": "2026-12-06T10:14:12.794Z"
+      "updatedAt": "2026-12-06T18:44:13.030Z"
     },
     {
       "id": "month10-wonder-14-名古屋wonder+-13:00-14:30",
@@ -5007,7 +5007,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+NAGOYA",
       "guideUpdatedAt": "2026-06-28T03:50:40.000Z",
-      "updatedAt": "2026-12-06T10:14:12.794Z"
+      "updatedAt": "2026-12-06T18:44:13.030Z"
     },
     {
       "id": "month10-wonder-14-千葉wonder+-15:00-16:30",
@@ -5044,7 +5044,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+CHIBA",
       "guideUpdatedAt": "2026-06-28T03:26:54.000Z",
-      "updatedAt": "2026-12-06T10:14:12.794Z"
+      "updatedAt": "2026-12-06T18:44:13.030Z"
     },
     {
       "id": "month10-wonder-14-札幌wonder+-19:00-21:00",
@@ -5068,7 +5068,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "札幌 Wonder+",
       "guideUpdatedAt": "2026-11-01T13:52:53.000Z",
-      "updatedAt": "2026-12-06T10:14:12.794Z"
+      "updatedAt": "2026-12-06T18:44:13.030Z"
     },
     {
       "id": "month10-wonder-14-銀座wonder+marketing-19:30-21:00",
@@ -5098,7 +5098,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 Wonder+Marketing",
       "guideUpdatedAt": "2026-11-06T03:07:18.000Z",
-      "updatedAt": "2026-12-06T10:14:12.794Z"
+      "updatedAt": "2026-12-06T18:44:13.031Z"
     },
     {
       "id": "month10-wonder-14-大阪wonder+-19:30-21:00",
@@ -5135,7 +5135,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+OSAKA",
       "guideUpdatedAt": "2026-06-28T04:13:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.795Z"
+      "updatedAt": "2026-12-06T18:44:13.031Z"
     },
     {
       "id": "month10-wonder-15-横浜wonder+-15:00-16:30",
@@ -5172,7 +5172,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+YOKOHAMA",
       "guideUpdatedAt": "2026-06-28T03:24:09.000Z",
-      "updatedAt": "2026-12-06T10:14:12.795Z"
+      "updatedAt": "2026-12-06T18:44:13.031Z"
     },
     {
       "id": "month10-wonder-15-銀座wonder+entertainment-20:00-22:00",
@@ -5209,7 +5209,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+Entertainment",
       "guideUpdatedAt": "2026-07-03T23:39:42.000Z",
-      "updatedAt": "2026-12-06T10:14:12.795Z"
+      "updatedAt": "2026-12-06T18:44:13.031Z"
     },
     {
       "id": "month10-wonder-16-大阪wonder+ladies-15:00-16:30",
@@ -5233,7 +5233,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "大阪 LadiesWonder+",
       "guideUpdatedAt": "2026-11-17T00:40:57.000Z",
-      "updatedAt": "2026-12-06T10:14:12.795Z"
+      "updatedAt": "2026-12-06T18:44:13.031Z"
     },
     {
       "id": "month10-wonder-16-大阪wonder+sales-15:30-17:00",
@@ -5257,7 +5257,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "大阪 SalesWonder+",
       "guideUpdatedAt": "2026-11-17T00:42:45.000Z",
-      "updatedAt": "2026-12-06T10:14:12.795Z"
+      "updatedAt": "2026-12-06T18:44:13.031Z"
     },
     {
       "id": "month10-wonder-16-京都wonder+-19:30-21:00",
@@ -5294,7 +5294,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+KYOTO",
       "guideUpdatedAt": "2026-06-28T03:21:03.000Z",
-      "updatedAt": "2026-12-06T10:14:12.795Z"
+      "updatedAt": "2026-12-06T18:44:13.032Z"
     },
     {
       "id": "month10-wonder-17-大阪朝wonder+-10:00-11:00",
@@ -5318,7 +5318,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+ 朝活（1on1形式）",
       "guideUpdatedAt": "2026-11-23T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.796Z"
+      "updatedAt": "2026-12-06T18:44:13.032Z"
     },
     {
       "id": "month10-wonder-17-大阪wonder+100コン-19:30-21:30",
@@ -5349,7 +5349,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+100コン",
       "guideUpdatedAt": "2026-10-05T14:35:44.000Z",
-      "updatedAt": "2026-12-06T10:14:12.796Z"
+      "updatedAt": "2026-12-06T18:44:13.032Z"
     },
     {
       "id": "month10-wonder-19-熊本wonder+-13:00-14:30",
@@ -5386,7 +5386,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KUMAMOTO",
       "guideUpdatedAt": "2026-07-07T00:59:27.000Z",
-      "updatedAt": "2026-12-06T10:14:12.796Z"
+      "updatedAt": "2026-12-06T18:44:13.032Z"
     },
     {
       "id": "month10-wonder-19-福岡wonder+-19:30-21:00",
@@ -5423,7 +5423,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+FUKUOKA",
       "guideUpdatedAt": "2026-08-09T13:41:54.000Z",
-      "updatedAt": "2026-12-06T10:14:12.796Z"
+      "updatedAt": "2026-12-06T18:44:13.032Z"
     },
     {
       "id": "month10-wonder-20-北九州wonder+-14:00-15:30",
@@ -5460,7 +5460,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+KITAKYUSYU",
       "guideUpdatedAt": "2026-06-26T00:25:40.000Z",
-      "updatedAt": "2026-12-06T10:14:12.796Z"
+      "updatedAt": "2026-12-06T18:44:13.033Z"
     },
     {
       "id": "month10-wonder-20-新宿wonder+alliance-19:30-21:00",
@@ -5490,7 +5490,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "新宿 Wonder+Alliance",
       "guideUpdatedAt": "2026-11-09T01:12:44.000Z",
-      "updatedAt": "2026-12-06T10:14:12.797Z"
+      "updatedAt": "2026-12-06T18:44:13.033Z"
     },
     {
       "id": "month10-wonder-21-大宮wonder+-15:00-16:30",
@@ -5527,7 +5527,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+OMIYA",
       "guideUpdatedAt": "2026-08-11T15:46:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.797Z"
+      "updatedAt": "2026-12-06T18:44:13.033Z"
     },
     {
       "id": "month10-wonder-22-新宿wonder+ses-14:00-15:30",
@@ -5557,7 +5557,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+SES",
       "guideUpdatedAt": "2026-11-09T01:18:15.000Z",
-      "updatedAt": "2026-12-06T10:14:12.797Z"
+      "updatedAt": "2026-12-06T18:44:13.033Z"
     },
     {
       "id": "month10-wonder-22-銀座wonder+cxo-19:30-21:00",
@@ -5594,7 +5594,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+CXO",
       "guideUpdatedAt": "2026-08-23T06:11:55.000Z",
-      "updatedAt": "2026-12-06T10:14:12.797Z"
+      "updatedAt": "2026-12-06T18:44:13.033Z"
     },
     {
       "id": "month10-wonder-23-横浜1on1wonder+-15:00-16:00",
@@ -5618,7 +5618,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+ 1on1",
       "guideUpdatedAt": "2026-10-06T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.797Z"
+      "updatedAt": "2026-12-06T18:44:13.034Z"
     },
     {
       "id": "month10-wonder-26-岡山wonder+-13:00-14:30",
@@ -5655,7 +5655,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+OKAYAMA",
       "guideUpdatedAt": "2026-09-10T08:32:24.000Z",
-      "updatedAt": "2026-12-06T10:14:12.797Z"
+      "updatedAt": "2026-12-06T18:44:13.034Z"
     },
     {
       "id": "month10-wonder-26-広島wonder+-13:00-14:30",
@@ -5692,7 +5692,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+HIROSHIMA",
       "guideUpdatedAt": "2026-06-28T01:41:17.000Z",
-      "updatedAt": "2026-12-06T10:14:12.798Z"
+      "updatedAt": "2026-12-06T18:44:13.034Z"
     },
     {
       "id": "month10-wonder-26-高崎wonder+-13:00-14:30",
@@ -5729,7 +5729,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+TAKASAKI",
       "guideUpdatedAt": "2026-07-25T14:36:03.000Z",
-      "updatedAt": "2026-12-06T10:14:12.798Z"
+      "updatedAt": "2026-12-06T18:44:13.034Z"
     },
     {
       "id": "month10-wonder-26-神戸wonder+-19:30-21:00",
@@ -5760,7 +5760,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KOBE",
       "guideUpdatedAt": "2026-09-14T12:40:13.000Z",
-      "updatedAt": "2026-12-06T10:14:12.798Z"
+      "updatedAt": "2026-12-06T18:44:13.034Z"
     },
     {
       "id": "month10-wonder-27-大阪wonder+-13:00-14:30",
@@ -5797,7 +5797,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+OSAKA",
       "guideUpdatedAt": "2026-06-28T04:13:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.798Z"
+      "updatedAt": "2026-12-06T18:44:13.035Z"
     },
     {
       "id": "month10-wonder-27-浜松wonder+-19:30-21:00",
@@ -5821,7 +5821,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "浜松 Wonder+",
       "guideUpdatedAt": "2026-11-08T14:06:32.000Z",
-      "updatedAt": "2026-12-06T10:14:12.798Z"
+      "updatedAt": "2026-12-06T18:44:13.035Z"
     },
     {
       "id": "month10-wonder-27-名古屋wonder+-19:30-21:00",
@@ -5858,7 +5858,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+NAGOYA",
       "guideUpdatedAt": "2026-06-28T03:50:40.000Z",
-      "updatedAt": "2026-12-06T10:14:12.798Z"
+      "updatedAt": "2026-12-06T18:44:13.035Z"
     },
     {
       "id": "month10-wonder-28-札幌wonder+-13:00-14:30",
@@ -5882,7 +5882,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "札幌 Wonder+",
       "guideUpdatedAt": "2026-11-01T13:52:53.000Z",
-      "updatedAt": "2026-12-06T10:14:12.798Z"
+      "updatedAt": "2026-12-06T18:44:13.036Z"
     },
     {
       "id": "month10-wonder-28-銀座wonder+beauty-15:00-16:30",
@@ -5913,7 +5913,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+Beauty",
       "guideUpdatedAt": "2026-09-23T07:48:47.000Z",
-      "updatedAt": "2026-12-06T10:14:12.799Z"
+      "updatedAt": "2026-12-06T18:44:13.036Z"
     },
     {
       "id": "month10-wonder-28-横浜wonder+leaders-19:30-21:00",
@@ -5943,7 +5943,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "横浜Wonder+Leaders",
       "guideUpdatedAt": "2026-10-21T12:30:48.000Z",
-      "updatedAt": "2026-12-06T10:14:12.799Z"
+      "updatedAt": "2026-12-06T18:44:13.036Z"
     },
     {
       "id": "month10-wonder-28-銀座wonder+gravity-19:30-21:00",
@@ -5967,7 +5967,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 +GravityWonder+",
       "guideUpdatedAt": "2026-11-17T00:40:16.000Z",
-      "updatedAt": "2026-12-06T10:14:12.799Z"
+      "updatedAt": "2026-12-06T18:44:13.036Z"
     },
     {
       "id": "month10-wonder-29-新宿wonder+100-13:00-14:30",
@@ -5998,7 +5998,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "新宿 Wonder+100",
       "guideUpdatedAt": "2026-11-03T14:07:41.000Z",
-      "updatedAt": "2026-12-06T10:14:12.799Z"
+      "updatedAt": "2026-12-06T18:44:13.036Z"
     },
     {
       "id": "month10-wonder-29-新宿wonder+100-15:00-16:30",
@@ -6029,7 +6029,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+100",
       "guideUpdatedAt": "2026-11-03T14:07:41.000Z",
-      "updatedAt": "2026-12-06T10:14:12.799Z"
+      "updatedAt": "2026-12-06T18:44:13.037Z"
     },
     {
       "id": "month10-wonder-29-銀座wonder+hr（人材）-19:30-21:00",
@@ -6060,7 +6060,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+ HR",
       "guideUpdatedAt": "2026-09-11T01:52:29.000Z",
-      "updatedAt": "2026-12-06T10:14:12.800Z"
+      "updatedAt": "2026-12-06T18:44:13.037Z"
     },
     {
       "id": "month11-wonder-4-横浜wonder+-15:00-16:30",
@@ -6097,7 +6097,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+YOKOHAMA",
       "guideUpdatedAt": "2026-06-28T03:24:09.000Z",
-      "updatedAt": "2026-12-06T10:14:12.800Z"
+      "updatedAt": "2026-12-06T18:44:13.037Z"
     },
     {
       "id": "month11-wonder-5-名古屋ladieswonder+-15:00-16:30",
@@ -6134,7 +6134,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+Ladies Nagoya",
       "guideUpdatedAt": "2026-06-28T03:17:20.000Z",
-      "updatedAt": "2026-12-06T10:14:12.800Z"
+      "updatedAt": "2026-12-06T18:44:13.038Z"
     },
     {
       "id": "month11-wonder-5-大宮wonder+-18:50-20:00",
@@ -6171,7 +6171,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+OMIYA",
       "guideUpdatedAt": "2026-08-11T15:46:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.800Z"
+      "updatedAt": "2026-12-06T18:44:13.038Z"
     },
     {
       "id": "month11-wonder-6-銀座wonder+story-15:30-17:30",
@@ -6201,7 +6201,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+Story",
       "guideUpdatedAt": "2026-10-21T07:02:17.000Z",
-      "updatedAt": "2026-12-06T10:14:12.800Z"
+      "updatedAt": "2026-12-06T18:44:13.039Z"
     },
     {
       "id": "month11-wonder-6-銀座wonder+freelance-19:30-21:00",
@@ -6225,7 +6225,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+ Freelance",
       "guideUpdatedAt": "2026-11-11T00:25:22.000Z",
-      "updatedAt": "2026-12-06T10:14:12.800Z"
+      "updatedAt": "2026-12-06T18:44:13.039Z"
     },
     {
       "id": "month11-wonder-10-静岡wonder+-13:00-14:30",
@@ -6262,7 +6262,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+SHIZUOKA",
       "guideUpdatedAt": "2026-06-28T03:54:08.000Z",
-      "updatedAt": "2026-12-06T10:14:12.801Z"
+      "updatedAt": "2026-12-06T18:44:13.039Z"
     },
     {
       "id": "month11-wonder-10-横浜wonder+leaders-19:30-21:00",
@@ -6292,7 +6292,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "横浜Wonder+Leaders",
       "guideUpdatedAt": "2026-10-21T12:30:48.000Z",
-      "updatedAt": "2026-12-06T10:14:12.801Z"
+      "updatedAt": "2026-12-06T18:44:13.039Z"
     },
     {
       "id": "month11-wonder-10-大阪wonder+-19:30-21:00",
@@ -6329,7 +6329,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+OSAKA",
       "guideUpdatedAt": "2026-06-28T04:13:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.801Z"
+      "updatedAt": "2026-12-06T18:44:13.040Z"
     },
     {
       "id": "month11-wonder-11-札幌wonder+-13:00-14:30",
@@ -6353,7 +6353,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "札幌 Wonder+",
       "guideUpdatedAt": "2026-11-01T13:52:53.000Z",
-      "updatedAt": "2026-12-06T10:14:12.801Z"
+      "updatedAt": "2026-12-06T18:44:13.040Z"
     },
     {
       "id": "month11-wonder-11-新宿wonder+realestate-13:00-14:30",
@@ -6377,7 +6377,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "新宿 Wonder+RealEstate",
       "guideUpdatedAt": "2026-11-11T00:26:09.000Z",
-      "updatedAt": "2026-12-06T10:14:12.801Z"
+      "updatedAt": "2026-12-06T18:44:13.040Z"
     },
     {
       "id": "month11-wonder-11-名古屋wonder+-15:00-16:30",
@@ -6414,7 +6414,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+NAGOYA",
       "guideUpdatedAt": "2026-06-28T03:50:40.000Z",
-      "updatedAt": "2026-12-06T10:14:12.801Z"
+      "updatedAt": "2026-12-06T18:44:13.040Z"
     },
     {
       "id": "month11-wonder-11-新宿wonder+hr-19:30-21:00",
@@ -6444,7 +6444,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+HR（人材）",
       "guideUpdatedAt": "2026-11-09T01:23:05.000Z",
-      "updatedAt": "2026-12-06T10:14:12.802Z"
+      "updatedAt": "2026-12-06T18:44:13.040Z"
     },
     {
       "id": "month11-wonder-12-銀座wonder+leaders-12:30-14:00",
@@ -6468,7 +6468,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "銀座 Wonder+Leaders",
       "guideUpdatedAt": "2026-11-11T00:22:39.000Z",
-      "updatedAt": "2026-12-06T10:14:12.802Z"
+      "updatedAt": "2026-12-06T18:44:13.041Z"
     },
     {
       "id": "month11-wonder-12-銀座wonder+ladies-15:00-16:30",
@@ -6492,7 +6492,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+Ladies",
       "guideUpdatedAt": "2026-11-11T00:21:05.000Z",
-      "updatedAt": "2026-12-06T10:14:12.802Z"
+      "updatedAt": "2026-12-06T18:44:13.041Z"
     },
     {
       "id": "month11-wonder-12-銀座wonder+ses-19:30-21:00",
@@ -6522,7 +6522,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 Wonder+SES",
       "guideUpdatedAt": "2026-11-09T01:19:27.000Z",
-      "updatedAt": "2026-12-06T10:14:12.802Z"
+      "updatedAt": "2026-12-06T18:44:13.041Z"
     },
     {
       "id": "month11-wonder-13-横浜1on1wonder+-15:00-16:00",
@@ -6546,7 +6546,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+ 1on1",
       "guideUpdatedAt": "2026-10-06T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.802Z"
+      "updatedAt": "2026-12-06T18:44:13.041Z"
     },
     {
       "id": "month11-wonder-16-熊本wonder+-13:00-14:30",
@@ -6583,7 +6583,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KUMAMOTO",
       "guideUpdatedAt": "2026-07-07T00:59:27.000Z",
-      "updatedAt": "2026-12-06T10:14:12.802Z"
+      "updatedAt": "2026-12-06T18:44:13.041Z"
     },
     {
       "id": "month11-wonder-16-銀座+gravitywonder+-19:30-21:00",
@@ -6607,7 +6607,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "銀座 +GravityWonder+",
       "guideUpdatedAt": "2026-11-17T00:40:16.000Z",
-      "updatedAt": "2026-12-06T10:14:12.803Z"
+      "updatedAt": "2026-12-06T18:44:13.041Z"
     },
     {
       "id": "month11-wonder-16-福岡wonder+-19:30-21:00",
@@ -6644,7 +6644,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+FUKUOKA",
       "guideUpdatedAt": "2026-08-09T13:41:54.000Z",
-      "updatedAt": "2026-12-06T10:14:12.803Z"
+      "updatedAt": "2026-12-06T18:44:13.042Z"
     },
     {
       "id": "month11-wonder-17-大阪leaderswonder+-13:00-14:30",
@@ -6674,7 +6674,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "大阪Wonder+Leaders",
       "guideUpdatedAt": "2026-10-21T12:19:36.000Z",
-      "updatedAt": "2026-12-06T10:14:12.803Z"
+      "updatedAt": "2026-12-06T18:44:13.042Z"
     },
     {
       "id": "month11-wonder-17-広島wonder+-15:00-16:30",
@@ -6711,7 +6711,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+HIROSHIMA",
       "guideUpdatedAt": "2026-06-28T01:41:17.000Z",
-      "updatedAt": "2026-12-06T10:14:12.803Z"
+      "updatedAt": "2026-12-06T18:44:13.042Z"
     },
     {
       "id": "month11-wonder-17-名古屋leaderswonder+-19:30-21:00",
@@ -6741,7 +6741,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "名古屋Wonder+Leaders",
       "guideUpdatedAt": "2026-10-21T12:27:03.000Z",
-      "updatedAt": "2026-12-06T10:14:12.803Z"
+      "updatedAt": "2026-12-06T18:44:13.042Z"
     },
     {
       "id": "month11-wonder-18-新宿wonder+beauty-15:00-16:30",
@@ -6772,7 +6772,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+Beauty",
       "guideUpdatedAt": "2026-09-23T07:48:47.000Z",
-      "updatedAt": "2026-12-06T10:14:12.803Z"
+      "updatedAt": "2026-12-06T18:44:13.043Z"
     },
     {
       "id": "month11-wonder-18-新宿wonder+marketing-19:30-21:00",
@@ -6802,7 +6802,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "新宿 Wonder+Marketing",
       "guideUpdatedAt": "2026-11-06T03:04:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.804Z"
+      "updatedAt": "2026-12-06T18:44:13.043Z"
     },
     {
       "id": "month11-wonder-19-横浜wonder+-19:30-21:00",
@@ -6839,7 +6839,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+YOKOHAMA",
       "guideUpdatedAt": "2026-06-28T03:24:09.000Z",
-      "updatedAt": "2026-12-06T10:14:12.804Z"
+      "updatedAt": "2026-12-06T18:44:13.043Z"
     },
     {
       "id": "month11-wonder-19-銀座wonder+entertainment-20:00-22:00",
@@ -6876,7 +6876,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+Entertainment",
       "guideUpdatedAt": "2026-07-03T23:39:42.000Z",
-      "updatedAt": "2026-12-06T10:14:12.804Z"
+      "updatedAt": "2026-12-06T18:44:13.043Z"
     },
     {
       "id": "month11-wonder-20-大阪saleswonder+-14:30-16:00",
@@ -6900,7 +6900,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "大阪 SalesWonder+",
       "guideUpdatedAt": "2026-11-17T00:42:45.000Z",
-      "updatedAt": "2026-12-06T10:14:12.804Z"
+      "updatedAt": "2026-12-06T18:44:13.044Z"
     },
     {
       "id": "month11-wonder-20-大阪ladieswonder+-15:00-16:30",
@@ -6924,7 +6924,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "大阪 LadiesWonder+",
       "guideUpdatedAt": "2026-11-17T00:40:57.000Z",
-      "updatedAt": "2026-12-06T10:14:12.804Z"
+      "updatedAt": "2026-12-06T18:44:13.044Z"
     },
     {
       "id": "month11-wonder-20-京都wonder+-19:30-21:00",
@@ -6961,7 +6961,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+KYOTO",
       "guideUpdatedAt": "2026-06-28T03:21:03.000Z",
-      "updatedAt": "2026-12-06T10:14:12.804Z"
+      "updatedAt": "2026-12-06T18:44:13.044Z"
     },
     {
       "id": "month11-wonder-20-神戸wonder+-19:30-21:00",
@@ -6992,7 +6992,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KOBE",
       "guideUpdatedAt": "2026-09-14T12:40:13.000Z",
-      "updatedAt": "2026-12-06T10:14:12.804Z"
+      "updatedAt": "2026-12-06T18:44:13.044Z"
     },
     {
       "id": "month11-wonder-21-大阪100人合コンwonder+-19:30-21:30",
@@ -7016,7 +7016,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "大阪 100人合コン 恋愛 LOVE Type 診断 PARTY 2026",
       "guideUpdatedAt": "2026-11-07T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.805Z"
+      "updatedAt": "2026-12-06T18:44:13.045Z"
     },
     {
       "id": "month11-wonder-23-東京100人カフェ会wonder+-13:00-15:00",
@@ -7040,7 +7040,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "東京100人カフェ会 Wonder+",
       "guideUpdatedAt": "2026-11-17T02:21:18.000Z",
-      "updatedAt": "2026-12-06T10:14:12.805Z"
+      "updatedAt": "2026-12-06T18:44:13.045Z"
     },
     {
       "id": "month11-wonder-24-大阪wonder+-13:00-14:30",
@@ -7077,7 +7077,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+OSAKA",
       "guideUpdatedAt": "2026-06-28T04:13:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.805Z"
+      "updatedAt": "2026-12-06T18:44:13.046Z"
     },
     {
       "id": "month11-wonder-24-札幌wonder+-19:00-20:30",
@@ -7101,7 +7101,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "札幌 Wonder+",
       "guideUpdatedAt": "2026-11-01T13:52:53.000Z",
-      "updatedAt": "2026-12-06T10:14:12.805Z"
+      "updatedAt": "2026-12-06T18:44:13.046Z"
     },
     {
       "id": "month11-wonder-24-名古屋wonder+-19:30-21:00",
@@ -7138,7 +7138,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+NAGOYA",
       "guideUpdatedAt": "2026-06-28T03:50:40.000Z",
-      "updatedAt": "2026-12-06T10:14:12.805Z"
+      "updatedAt": "2026-12-06T18:44:13.046Z"
     },
     {
       "id": "month11-wonder-25-銀座wonder+cxo-19:30-21:00",
@@ -7175,7 +7175,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+CXO",
       "guideUpdatedAt": "2026-08-23T06:11:55.000Z",
-      "updatedAt": "2026-12-06T10:14:12.805Z"
+      "updatedAt": "2026-12-06T18:44:13.046Z"
     },
     {
       "id": "month11-wonder-26-新宿wonder+100-13:00-14:30",
@@ -7206,7 +7206,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+100",
       "guideUpdatedAt": "2026-11-03T14:07:41.000Z",
-      "updatedAt": "2026-12-06T10:14:12.806Z"
+      "updatedAt": "2026-12-06T18:44:13.046Z"
     },
     {
       "id": "month11-wonder-26-新宿wonder+100-15:00-16:30",
@@ -7237,7 +7237,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+100",
       "guideUpdatedAt": "2026-11-03T14:07:41.000Z",
-      "updatedAt": "2026-12-06T10:14:12.806Z"
+      "updatedAt": "2026-12-06T18:44:13.047Z"
     },
     {
       "id": "month11-wonder-27-横浜1on1wonder+-15:00-16:00",
@@ -7261,7 +7261,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+ 1on1",
       "guideUpdatedAt": "2026-10-06T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.806Z"
+      "updatedAt": "2026-12-06T18:44:13.047Z"
     },
     {
       "id": "month11-wonder-30-船橋wonder+-14:00-15:30",
@@ -7298,7 +7298,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+CHIBA",
       "guideUpdatedAt": "2026-06-28T03:26:54.000Z",
-      "updatedAt": "2026-12-06T10:14:12.806Z"
+      "updatedAt": "2026-12-06T18:44:13.047Z"
     },
     {
       "id": "month11-wonder-30-大宮wonder+-15:00-16:30",
@@ -7335,7 +7335,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+OMIYA",
       "guideUpdatedAt": "2026-08-11T15:46:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.806Z"
+      "updatedAt": "2026-12-06T18:44:13.047Z"
     },
     {
       "id": "month11-wonder-30-銀座wonder+alliance-19:30-21:00",
@@ -7365,7 +7365,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "銀座 Wonder+Alliance",
       "guideUpdatedAt": "2026-11-09T01:14:47.000Z",
-      "updatedAt": "2026-12-06T10:14:12.807Z"
+      "updatedAt": "2026-12-06T18:44:13.048Z"
     },
     {
       "id": "month12-wonder-1-宇都宮wonder+-13:00-14:30",
@@ -7402,7 +7402,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+UTUNOMIYA",
       "guideUpdatedAt": "2026-08-09T13:20:44.000Z",
-      "updatedAt": "2026-12-06T10:14:12.807Z"
+      "updatedAt": "2026-12-06T18:44:13.048Z"
     },
     {
       "id": "month12-wonder-1-銀座wonder+prime40-15:00-16:30",
@@ -7426,7 +7426,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "銀座 Wonder+Prime40",
       "guideUpdatedAt": "2026-11-08T14:09:13.000Z",
-      "updatedAt": "2026-12-06T10:14:12.807Z"
+      "updatedAt": "2026-12-06T18:44:13.048Z"
     },
     {
       "id": "month12-wonder-1-仙台ガーデンwonder+-19:30-21:00",
@@ -7463,7 +7463,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+SENDAI",
       "guideUpdatedAt": "2026-07-07T01:09:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.807Z"
+      "updatedAt": "2026-12-06T18:44:13.048Z"
     },
     {
       "id": "month12-wonder-2-銀座wonder+freelance-13:00-14:30",
@@ -7487,7 +7487,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 Wonder+Freelance",
       "guideUpdatedAt": "2026-10-21T12:33:37.000Z",
-      "updatedAt": "2026-12-06T10:14:12.807Z"
+      "updatedAt": "2026-12-06T18:44:13.048Z"
     },
     {
       "id": "month12-wonder-2-名古屋wonder+ladies-15:00-16:30",
@@ -7524,7 +7524,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+Ladies Nagoya",
       "guideUpdatedAt": "2026-06-28T03:17:20.000Z",
-      "updatedAt": "2026-12-06T10:14:12.807Z"
+      "updatedAt": "2026-12-06T18:44:13.049Z"
     },
     {
       "id": "month12-wonder-3-横浜1on1wonder+-15:00-16:00",
@@ -7548,7 +7548,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+ 1on1",
       "guideUpdatedAt": "2026-10-06T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.808Z"
+      "updatedAt": "2026-12-06T18:44:13.049Z"
     },
     {
       "id": "month12-wonder-3-銀座wonder+realestate-15:00-16:30",
@@ -7572,7 +7572,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 Wonder+RealEstate",
       "guideUpdatedAt": "2026-11-11T00:27:22.000Z",
-      "updatedAt": "2026-12-06T10:14:12.808Z"
+      "updatedAt": "2026-12-06T18:44:13.049Z"
     },
     {
       "id": "month12-wonder-3-銀座w∔engineerwonder+-19:30-21:00",
@@ -7596,7 +7596,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "銀座W∔Engineer Wonder+",
       "guideUpdatedAt": "2026-11-08T14:09:26.000Z",
-      "updatedAt": "2026-12-06T10:14:12.808Z"
+      "updatedAt": "2026-12-06T18:44:13.049Z"
     },
     {
       "id": "month12-wonder-7-浜松wonder+-13:00-14:30",
@@ -7620,7 +7620,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "浜松 Wonder+",
       "guideUpdatedAt": "2026-11-08T14:06:32.000Z",
-      "updatedAt": "2026-12-06T10:14:12.808Z"
+      "updatedAt": "2026-12-06T18:44:13.049Z"
     },
     {
       "id": "month12-wonder-7-大阪wonder+-19:30-21:00",
@@ -7657,7 +7657,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+OSAKA",
       "guideUpdatedAt": "2026-06-28T04:13:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.808Z"
+      "updatedAt": "2026-12-06T18:44:13.049Z"
     },
     {
       "id": "month12-wonder-8-熊本未来wonder+-13:00-14:30",
@@ -7694,7 +7694,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+KUMAMOTO",
       "guideUpdatedAt": "2026-07-07T00:59:27.000Z",
-      "updatedAt": "2026-12-06T10:14:12.809Z"
+      "updatedAt": "2026-12-06T18:44:13.050Z"
     },
     {
       "id": "month12-wonder-8-岡山npdwonder+-15:00-16:30",
@@ -7731,7 +7731,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+OKAYAMA",
       "guideUpdatedAt": "2026-09-10T08:32:24.000Z",
-      "updatedAt": "2026-12-06T10:14:12.809Z"
+      "updatedAt": "2026-12-06T18:44:13.050Z"
     },
     {
       "id": "month12-wonder-8-神戸サンwonder+-15:00-16:30",
@@ -7762,7 +7762,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+KOBE",
       "guideUpdatedAt": "2026-09-14T12:40:13.000Z",
-      "updatedAt": "2026-12-06T10:14:12.809Z"
+      "updatedAt": "2026-12-06T18:44:13.050Z"
     },
     {
       "id": "month12-wonder-8-広島サンwonder+-19:30-21:00",
@@ -7799,7 +7799,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+HIROSHIMA",
       "guideUpdatedAt": "2026-06-28T01:41:17.000Z",
-      "updatedAt": "2026-12-06T10:14:12.809Z"
+      "updatedAt": "2026-12-06T18:44:13.050Z"
     },
     {
       "id": "month12-wonder-8-福岡東洋wonder+-19:30-21:00",
@@ -7836,7 +7836,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+FUKUOKA",
       "guideUpdatedAt": "2026-08-09T13:41:54.000Z",
-      "updatedAt": "2026-12-06T10:14:12.809Z"
+      "updatedAt": "2026-12-06T18:44:13.050Z"
     },
     {
       "id": "month12-wonder-9-銀座wonder+ses-13:00-14:30",
@@ -7866,7 +7866,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 Wonder+SES",
       "guideUpdatedAt": "2026-11-09T01:19:27.000Z",
-      "updatedAt": "2026-12-06T10:14:12.809Z"
+      "updatedAt": "2026-12-06T18:44:13.051Z"
     },
     {
       "id": "month12-wonder-9-名古屋wonder+-13:00-14:30",
@@ -7903,7 +7903,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+NAGOYA",
       "guideUpdatedAt": "2026-06-28T03:50:40.000Z",
-      "updatedAt": "2026-12-06T10:14:12.810Z"
+      "updatedAt": "2026-12-06T18:44:13.051Z"
     },
     {
       "id": "month12-wonder-9-銀座wonder+hr（人材）-15:00-16:30",
@@ -7933,7 +7933,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 Wonder+HR（人材）",
       "guideUpdatedAt": "2026-11-09T01:24:10.000Z",
-      "updatedAt": "2026-12-06T10:14:12.810Z"
+      "updatedAt": "2026-12-06T18:44:13.051Z"
     },
     {
       "id": "month12-wonder-10-銀座wonder+20代限定-15:00-16:30",
@@ -7957,7 +7957,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "銀座 Wonder+20代限定",
       "guideUpdatedAt": "2026-11-08T17:10:08.000Z",
-      "updatedAt": "2026-12-06T10:14:12.810Z"
+      "updatedAt": "2026-12-06T18:44:13.052Z"
     },
     {
       "id": "month12-wonder-10-横浜wonder+leaders-19:30-21:00",
@@ -7987,7 +7987,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "横浜Wonder+Leaders",
       "guideUpdatedAt": "2026-10-21T12:30:48.000Z",
-      "updatedAt": "2026-12-06T10:14:12.810Z"
+      "updatedAt": "2026-12-06T18:44:13.052Z"
     },
     {
       "id": "month12-wonder-10-銀座wonder+gravity-19:30-21:00",
@@ -8011,7 +8011,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 +GravityWonder+",
       "guideUpdatedAt": "2026-11-17T00:40:16.000Z",
-      "updatedAt": "2026-12-06T10:14:12.810Z"
+      "updatedAt": "2026-12-06T18:44:13.052Z"
     },
     {
       "id": "month12-wonder-11-大阪wonder+ladies-14:30-16:00",
@@ -8035,7 +8035,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "大阪 LadiesWonder+",
       "guideUpdatedAt": "2026-11-17T00:40:57.000Z",
-      "updatedAt": "2026-12-06T10:14:12.810Z"
+      "updatedAt": "2026-12-06T18:44:13.052Z"
     },
     {
       "id": "month12-wonder-11-大阪wonder+sales-15:00-16:30",
@@ -8059,7 +8059,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "大阪 SalesWonder+",
       "guideUpdatedAt": "2026-11-17T00:42:45.000Z",
-      "updatedAt": "2026-12-06T10:14:12.810Z"
+      "updatedAt": "2026-12-06T18:44:13.053Z"
     },
     {
       "id": "month12-wonder-11-京都kokowonder+-19:30-21:00",
@@ -8096,7 +8096,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+KYOTO",
       "guideUpdatedAt": "2026-06-28T03:21:03.000Z",
-      "updatedAt": "2026-12-06T10:14:12.811Z"
+      "updatedAt": "2026-12-06T18:44:13.053Z"
     },
     {
       "id": "month12-wonder-12-大阪wonder+100人コン-19:30-21:30",
@@ -8120,7 +8120,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "大阪 100人合コン LOVE STORY Xmas PARTY 2026",
       "guideUpdatedAt": "2026-11-22T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.811Z"
+      "updatedAt": "2026-12-06T18:44:13.053Z"
     },
     {
       "id": "month12-wonder-14-銀座wonder+ai＆tech-15:00-16:30",
@@ -8144,7 +8144,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+AI＆TECH",
       "guideUpdatedAt": "2026-11-22T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.811Z"
+      "updatedAt": "2026-12-06T18:44:13.053Z"
     },
     {
       "id": "month12-wonder-14-w+ウィル忘年会wonder+ウィル忘年会-19:30-21:00",
@@ -8168,7 +8168,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "",
       "guideUpdatedAt": "",
-      "updatedAt": "2026-12-06T10:14:12.811Z"
+      "updatedAt": "2026-12-06T18:44:13.053Z"
     },
     {
       "id": "month12-wonder-15-銀座wonder+beauty-13:00-14:30",
@@ -8199,7 +8199,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+Beauty",
       "guideUpdatedAt": "2026-09-23T07:48:47.000Z",
-      "updatedAt": "2026-12-06T10:14:12.811Z"
+      "updatedAt": "2026-12-06T18:44:13.054Z"
     },
     {
       "id": "month12-wonder-15-銀座wonder+marketing-15:00-16:30",
@@ -8229,7 +8229,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "銀座 Wonder+Marketing",
       "guideUpdatedAt": "2026-11-06T03:07:18.000Z",
-      "updatedAt": "2026-12-06T10:14:12.811Z"
+      "updatedAt": "2026-12-06T18:44:13.054Z"
     },
     {
       "id": "month12-wonder-16-横浜wonder+-15:00-16:30",
@@ -8266,7 +8266,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+YOKOHAMA",
       "guideUpdatedAt": "2026-06-28T03:24:09.000Z",
-      "updatedAt": "2026-12-06T10:14:12.811Z"
+      "updatedAt": "2026-12-06T18:44:13.054Z"
     },
     {
       "id": "month12-wonder-16-銀座wonder+士業professional-15:00-16:30",
@@ -8290,7 +8290,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "銀座 Wonder+士業Professional",
       "guideUpdatedAt": "2026-11-08T14:06:57.000Z",
-      "updatedAt": "2026-12-06T10:14:12.812Z"
+      "updatedAt": "2026-12-06T18:44:13.054Z"
     },
     {
       "id": "month12-wonder-16-銀座wonder+cxo-19:30-21:00",
@@ -8327,7 +8327,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+CXO",
       "guideUpdatedAt": "2026-08-23T06:11:55.000Z",
-      "updatedAt": "2026-12-06T10:14:12.812Z"
+      "updatedAt": "2026-12-06T18:44:13.055Z"
     },
     {
       "id": "month12-wonder-17-銀座wonder+leaders-12:30-14:00",
@@ -8351,7 +8351,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "銀座 Wonder+Leaders",
       "guideUpdatedAt": "2026-11-11T00:22:39.000Z",
-      "updatedAt": "2026-12-06T10:14:12.812Z"
+      "updatedAt": "2026-12-06T18:44:13.055Z"
     },
     {
       "id": "month12-wonder-17-銀座wonder+ladies-15:00-16:30",
@@ -8375,7 +8375,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+ Ladies",
       "guideUpdatedAt": "2026-10-21T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.812Z"
+      "updatedAt": "2026-12-06T18:44:13.055Z"
     },
     {
       "id": "month12-wonder-17-銀座wonder+entertainment-20:00-22:00",
@@ -8412,7 +8412,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+Entertainment",
       "guideUpdatedAt": "2026-07-03T23:39:42.000Z",
-      "updatedAt": "2026-12-06T10:14:12.812Z"
+      "updatedAt": "2026-12-06T18:44:13.055Z"
     },
     {
       "id": "month12-wonder-21-名古屋wonder+leaders-13:00-14:30",
@@ -8442,7 +8442,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "名古屋Wonder+Leaders",
       "guideUpdatedAt": "2026-10-21T12:27:03.000Z",
-      "updatedAt": "2026-12-06T10:14:12.813Z"
+      "updatedAt": "2026-12-06T18:44:13.055Z"
     },
     {
       "id": "month12-wonder-21-新宿wonder+freelance-15:00-16:30",
@@ -8466,7 +8466,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "新宿 Wonder+Freelance",
       "guideUpdatedAt": "2026-11-08T14:07:32.000Z",
-      "updatedAt": "2026-12-06T10:14:12.813Z"
+      "updatedAt": "2026-12-06T18:44:13.056Z"
     },
     {
       "id": "month12-wonder-21-船橋wonder+-15:00-16:30",
@@ -8503,7 +8503,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "Wonder+CHIBA",
       "guideUpdatedAt": "2026-06-28T03:26:54.000Z",
-      "updatedAt": "2026-12-06T10:14:12.813Z"
+      "updatedAt": "2026-12-06T18:44:13.056Z"
     },
     {
       "id": "month12-wonder-21-大阪wonder+leaders-19:30-21:00",
@@ -8533,7 +8533,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "大阪Wonder+Leaders",
       "guideUpdatedAt": "2026-10-21T12:19:36.000Z",
-      "updatedAt": "2026-12-06T10:14:12.813Z"
+      "updatedAt": "2026-12-06T18:44:13.056Z"
     },
     {
       "id": "month12-wonder-22-新宿wonder+realestate-13:00-14:30",
@@ -8557,7 +8557,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "新宿 Wonder+RealEstate",
       "guideUpdatedAt": "2026-11-11T00:26:09.000Z",
-      "updatedAt": "2026-12-06T10:14:12.813Z"
+      "updatedAt": "2026-12-06T18:44:13.056Z"
     },
     {
       "id": "month12-wonder-22-大宮refwonder+-14:00-15:30",
@@ -8594,7 +8594,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+OMIYA",
       "guideUpdatedAt": "2026-08-11T15:46:11.000Z",
-      "updatedAt": "2026-12-06T10:14:12.813Z"
+      "updatedAt": "2026-12-06T18:44:13.056Z"
     },
     {
       "id": "month12-wonder-22-横浜1on1wonder+-19:30-20:30",
@@ -8618,7 +8618,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "Wonder+ 1on1",
       "guideUpdatedAt": "2026-10-06T15:00:00.000Z",
-      "updatedAt": "2026-12-06T10:14:12.813Z"
+      "updatedAt": "2026-12-06T18:44:13.057Z"
     },
     {
       "id": "month12-wonder-23-新宿wonder+100-13:00-14:30",
@@ -8649,7 +8649,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+100",
       "guideUpdatedAt": "2026-11-03T14:07:41.000Z",
-      "updatedAt": "2026-12-06T10:14:12.814Z"
+      "updatedAt": "2026-12-06T18:44:13.057Z"
     },
     {
       "id": "month12-wonder-23-新宿wonder+100-15:00-16:30",
@@ -8680,7 +8680,7 @@
       "datetimeAdjusted": true,
       "matchedGuideTitle": "新宿 Wonder+100",
       "guideUpdatedAt": "2026-11-03T14:07:41.000Z",
-      "updatedAt": "2026-12-06T10:14:12.814Z"
+      "updatedAt": "2026-12-06T18:44:13.057Z"
     },
     {
       "id": "month12-wonder-28-銀座wonder+2026f-19:30-21:00",
@@ -8704,7 +8704,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "銀座 Wonder+2026F",
       "guideUpdatedAt": "2026-11-17T01:20:22.000Z",
-      "updatedAt": "2026-12-06T10:14:12.814Z"
+      "updatedAt": "2026-12-06T18:44:13.057Z"
     },
     {
       "id": "month12-wonder-29-新宿100人カフェwonder+-19:30-21:30",
@@ -8728,7 +8728,7 @@
       "datetimeAdjusted": false,
       "matchedGuideTitle": "新宿100人カフェ Wonder+",
       "guideUpdatedAt": "2026-11-08T14:26:25.000Z",
-      "updatedAt": "2026-12-06T10:14:12.814Z"
+      "updatedAt": "2026-12-06T18:44:13.057Z"
     },
     {
       "id": "month12-wonder-31-新宿カウントダウンwonder+-22:00-24:00",
@@ -8751,8 +8751,8 @@
       "venueAdjusted": false,
       "datetimeAdjusted": true,
       "matchedGuideTitle": "[東京 / 新宿] Wonder+LOVE＆Meeting　100人規模・独身者限定　恋の100人交流♡カウントダウンパーティー2027",
-      "guideUpdatedAt": "2026-12-06T10:14:12.759Z",
-      "updatedAt": "2026-12-06T10:14:12.814Z"
+      "guideUpdatedAt": "2026-12-06T18:44:12.984Z",
+      "updatedAt": "2026-12-06T18:44:13.057Z"
     }
   ],
   "venueMaster": [

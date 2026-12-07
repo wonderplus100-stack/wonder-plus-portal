@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-07T00:54:13.516Z",
+  "updatedAt": "2026-12-07T09:24:08.909Z",
   "source": "formatted-schedule-sheet",
   "masterSource": "formatted-schedule-sheet",
   "scheduleCounts": {
@@ -1601,10 +1601,6 @@
     "2026|12|8|wonder|神戸サンwonder+|15:00-16:30": [
       "大西正人"
     ],
-    "2026|12|11|wonder|京都kokowonder+|19:30-21:00": [
-      "大西正人",
-      "高杉裕輔"
-    ],
     "2026|12|11|wonder|大阪wonder+ladies|15:00-16:30": [
       "大西正人",
       "高杉裕輔"
@@ -1686,6 +1682,9 @@
     "2026|12|10|wonder|横浜wonder+leaders|19:30-21:00": [
       "高杉裕輔",
       "荒井沙也香"
+    ],
+    "2026|12|11|wonder|京都kokowonder+|19:30-21:00": [
+      "高杉裕輔"
     ],
     "2026|12|16|wonder|銀座wonder+士業professional|15:00-16:30": [
       "高杉裕輔"

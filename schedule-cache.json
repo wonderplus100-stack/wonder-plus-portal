@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-06T18:44:09.206Z",
+  "updatedAt": "2026-12-07T00:54:13.516Z",
   "source": "formatted-schedule-sheet",
   "masterSource": "formatted-schedule-sheet",
   "scheduleCounts": {
@@ -1743,6 +1743,9 @@
     ],
     "2027|1|21|wonder|銀座wonder+ladies|15:00-16:30": [
       "長田瑞穂"
+    ],
+    "2027|1|12|wonder|静岡wonder+|19:30-21:00": [
+      "望月佳奈"
     ]
   },
   "schedules": {

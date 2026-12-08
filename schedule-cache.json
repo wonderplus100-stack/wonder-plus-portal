@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-08T08:04:12.248Z",
+  "updatedAt": "2026-12-08T20:24:17.024Z",
   "source": "formatted-schedule-sheet",
   "masterSource": "formatted-schedule-sheet",
   "scheduleCounts": {
@@ -1745,6 +1745,12 @@
     ],
     "2027|1|12|wonder|静岡wonder+|19:30-21:00": [
       "望月佳奈"
+    ],
+    "2026|12|11|wonder|大阪wonder+ladies|14:30-16:00": [
+      "高杉裕輔"
+    ],
+    "2026|12|11|wonder|大阪wonder+sales|15:00-16:30": [
+      "高杉裕輔"
     ]
   },
   "schedules": {

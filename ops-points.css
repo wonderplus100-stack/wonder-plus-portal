@@ -148,3 +148,11 @@
 .ops-noattend .ops-na-text { flex: 1 1 220px; font-size: 13px; color: var(--muted, #52616b); }
 .ops-noattend .ops-na-ok { color: #1c7a45; font-weight: 700; }
 .ops-noattend .member-button { flex: 0 0 auto; }
+
+
+/* 未反映のチェックがあるとき: 更新欄を目立たせる(押し忘れ防止) */
+.member-savebar.ops-unsaved { background: #fff4e0; border: 1px solid #f0b34a; border-radius: 10px; padding: 8px 10px; }
+.member-savebar.ops-unsaved .member-status { color: #8a5200; font-weight: 700; }
+.member-savebar.ops-unsaved #memberSaveAssignments { animation: ops-unsaved-pulse 1.4s ease-in-out infinite; }
+@keyframes ops-unsaved-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(240, 179, 74, 0.7); } 50% { box-shadow: 0 0 0 7px rgba(240, 179, 74, 0); } }
+@media (prefers-reduced-motion: reduce) { .member-savebar.ops-unsaved #memberSaveAssignments { animation: none; } }

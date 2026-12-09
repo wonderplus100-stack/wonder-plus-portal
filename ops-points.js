@@ -726,6 +726,27 @@
     else bar.innerHTML = '<span class="ops-na-text">' + info.month + '月に参加できる日がない方は、こちらを押すと入力済みになります。</span><button class="member-button" type="button" data-na="set"' + dis + '>' + info.month + '月は参加なし(入力完了)</button>';
   }
 
+  /* ------------------------------------------------------------------ 未反映のチェックの見落とし防止
+     チェックを付けただけでは保存されず、「参加チェックを更新」を押して初めて反映される。押し忘れたまま画面を閉じると
+     チェックが消えるため、未反映があるあいだは更新欄を目立たせ、閉じる・移動するときに確認を出す。 */
+  function unsavedCount() {
+    try {
+      if (!me() || typeof getAssignmentDiff !== 'function') return 0;
+      var d = getAssignmentDiff();
+      return d.added.length + d.removed.length;
+    } catch (e) { return 0; }
+  }
+  function markUnsaved() {
+    var bar = document.querySelector('.member-savebar'), n = unsavedCount();
+    if (!bar) return;
+    bar.classList.toggle('ops-unsaved', n > 0);
+    var status = document.getElementById('memberPendingStatus');
+    if (status && n > 0 && status.textContent.indexOf('⚠') !== 0) status.textContent = '⚠ ' + status.textContent;
+  }
+  window.addEventListener('beforeunload', function (ev) {
+    if (unsavedCount() > 0) { ev.preventDefault(); ev.returnValue = ''; return ''; }
+  });
+
   /* ------------------------------------------------------------------ boot */
   function boot() {
     readCache();                       // last result for this account: shown as soon as the list is drawn
@@ -768,6 +789,7 @@
       }
     } catch (err) { /* timer fallback */ }
     setInterval(syncUser, 3000);
+    setInterval(markUnsaved, 800);
     setInterval(function () { if (me() && !document.hidden) loadOverview(); }, 120000);
     document.addEventListener('visibilitychange', function () { if (!document.hidden && me()) loadOverview(); });
     syncUser();

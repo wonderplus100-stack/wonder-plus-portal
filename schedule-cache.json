@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-09T18:44:12.439Z",
+  "updatedAt": "2026-12-10T07:54:09.463Z",
   "source": "formatted-schedule-sheet",
   "masterSource": "formatted-schedule-sheet",
   "scheduleCounts": {
@@ -1503,8 +1503,7 @@
     "2026|12|10|wonder|銀座wonder+20代限定|15:00-16:30": [
       "小宮留衣",
       "大西正人",
-      "高杉裕輔",
-      "米元惠一朗"
+      "高杉裕輔"
     ],
     "2026|12|10|wonder|銀座wonder+gravity|19:30-21:00": [
       "小宮留衣",
@@ -1744,7 +1743,8 @@
       "長田瑞穂"
     ],
     "2027|1|12|wonder|静岡wonder+|19:30-21:00": [
-      "望月佳奈"
+      "望月佳奈",
+      "飯田　泰之"
     ],
     "2026|12|11|wonder|大阪wonder+ladies|14:30-16:00": [
       "高杉裕輔"

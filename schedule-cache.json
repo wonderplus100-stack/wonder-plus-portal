@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-11T01:04:08.968Z",
+  "updatedAt": "2026-12-11T16:14:12.133Z",
   "source": "formatted-schedule-sheet",
   "masterSource": "formatted-schedule-sheet",
   "scheduleCounts": {
@@ -1730,16 +1730,20 @@
       "荒井沙也香"
     ],
     "2027|1|21|wonder|銀座wonder+leaders|12:30-14:00": [
-      "長田瑞穂"
+      "長田瑞穂",
+      "荒井沙也香"
     ],
     "2027|1|28|wonder|新宿wonder+100|13:00-14:30": [
-      "長田瑞穂"
+      "長田瑞穂",
+      "荒井沙也香"
     ],
     "2027|1|28|wonder|新宿wonder+100|15:00-16:30": [
-      "長田瑞穂"
+      "長田瑞穂",
+      "荒井沙也香"
     ],
     "2027|1|21|wonder|銀座wonder+ladies|15:00-16:30": [
-      "長田瑞穂"
+      "長田瑞穂",
+      "荒井沙也香"
     ],
     "2027|1|12|wonder|静岡wonder+|19:30-21:00": [
       "望月佳奈",
@@ -1750,6 +1754,33 @@
     ],
     "2026|12|11|wonder|大阪wonder+sales|15:00-16:30": [
       "高杉裕輔"
+    ],
+    "2027|1|8|wonder|横浜1on1wonder+|15:00-16:00": [
+      "荒井沙也香"
+    ],
+    "2027|1|14|wonder|横浜wonder+leaders|19:30-21:00": [
+      "荒井沙也香"
+    ],
+    "2027|1|14|wonder|銀座wonder+40代以上|15:00-16:30": [
+      "荒井沙也香"
+    ],
+    "2027|1|18|wonder|銀座wonder+beauty|15:00-16:30": [
+      "荒井沙也香"
+    ],
+    "2027|1|18|wonder|新宿wonder+coaching＆career|19:30-21:00": [
+      "荒井沙也香"
+    ],
+    "2027|1|19|wonder|横浜wonder+|15:00-16:30": [
+      "荒井沙也香"
+    ],
+    "2027|1|21|wonder|銀座wonder+entertainment|20:00-22:00": [
+      "荒井沙也香"
+    ],
+    "2027|1|28|wonder|新宿wonder+spiritual|19:30-21:00": [
+      "荒井沙也香"
+    ],
+    "2027|1|29|wonder|横浜1on1wonder+|15:00-16:00": [
+      "荒井沙也香"
     ]
   },
   "schedules": {

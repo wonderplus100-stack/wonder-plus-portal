@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-14T04:29:09.480Z",
+  "updatedAt": "2026-12-14T21:34:09.746Z",
   "source": "formatted-schedule-sheet",
   "masterSource": "formatted-schedule-sheet",
   "scheduleCounts": {
@@ -1771,7 +1771,8 @@
       "荒井沙也香"
     ],
     "2027|1|19|wonder|横浜wonder+|15:00-16:30": [
-      "荒井沙也香"
+      "荒井沙也香",
+      "金田雄貴"
     ],
     "2027|1|21|wonder|銀座wonder+entertainment|20:00-22:00": [
       "荒井沙也香"
@@ -1781,6 +1782,15 @@
     ],
     "2027|1|29|wonder|横浜1on1wonder+|15:00-16:00": [
       "荒井沙也香"
+    ],
+    "2027|1|18|wonder|銀座wonder+gravity|19:30-21:00": [
+      "石田和久"
+    ],
+    "2027|1|25|wonder|新宿wonder+creators|19:30-21:00": [
+      "石田和久"
+    ],
+    "2027|1|26|wonder|銀座wonder+alliance|19:30-21:00": [
+      "石田和久"
     ]
   },
   "schedules": {

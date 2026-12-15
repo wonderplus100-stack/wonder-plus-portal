@@ -3868,6 +3868,7 @@
     const savedMemberView = readSavedMemberView();
     let activeMemberCategory = MEMBER_CATEGORIES.includes(savedMemberView.category) ? savedMemberView.category : "wonder";
     let activeMemberMonth = Number(savedMemberView.month) || 6;
+    let lastMemberSaveError = "";   // 直前の保存が失敗した理由(未反映の表示に添える)
     let memberMonthWanted = Number(savedMemberView.month) || 0; // 0 = まだ月を選んでいない(現在の月を表示)
     function saveMemberView() {
       try { sessionStorage.setItem(MEMBER_VIEW_STORAGE_KEY, JSON.stringify({ month: memberMonthWanted, category: activeMemberCategory })); } catch (error) { /* sessionStorage unavailable */ }
@@ -4460,7 +4461,7 @@
       if (memberSaveAssignments) memberSaveAssignments.disabled = !currentMember;
       if (memberPendingStatus) {
         memberPendingStatus.textContent = count
-          ? `${count}件の変更があります。参加チェックを更新すると反映されます。`
+          ? `${count}件の変更があります。参加チェックを更新すると反映されます。${lastMemberSaveError ? ` (直前の保存は失敗しました: ${lastMemberSaveError})` : ""}`
           : "現在のチェックは反映済みです。変更したら再度更新できます。";
       }
     }
@@ -5941,6 +5942,14 @@
       return restoreTokenFromSavedLogin();
     }
 
+    // 参加チェックの保存: 60秒で時間切れにして、画面の操作ロックを必ず解除する
+    function callMemberSaveBatch(params) {
+      return Promise.race([
+        callPortalAction("toggleAssignmentsBatch", params),
+        new Promise((resolve, reject) => setTimeout(() => reject(new Error("保存に時間がかかりすぎています(通信が不安定な可能性があります)。")), 60000))
+      ]);
+    }
+
     function shouldRetryMemberAuth(payloadOrError) {
       const message = String(payloadOrError?.message || payloadOrError || "").toLowerCase();
       return /login|token|auth|ログイン|認証|期限|有効/.test(message);
@@ -6436,13 +6445,13 @@
         // overhead, so a batch of changes could leave the UI locked for a long
         // time. One batched call keeps this fast regardless of how many
         // events were toggled.
-        let latestPayload = await callPortalAction("toggleAssignmentsBatch", {
+        let latestPayload = await callMemberSaveBatch({
           token,
           changes: JSON.stringify(changes)
         });
         if (!latestPayload.ok && shouldRetryMemberAuth(latestPayload)) {
           token = await restoreTokenFromSavedLogin();
-          latestPayload = await callPortalAction("toggleAssignmentsBatch", {
+          latestPayload = await callMemberSaveBatch({
             token,
             changes: JSON.stringify(changes)
           });
@@ -6467,14 +6476,14 @@
         });
         renderSchedule(activeScheduleKey);
         renderMemberScheduleList();
+        lastMemberSaveError = "";
         setMemberStatus("参加チェックを更新しました。");
       } catch (error) {
-        applyLocalAssignmentChanges(changes);
-        userAssignments = new Set(pendingAssignments);
-        saveStoredMemberAssignments();
-        renderSchedule(activeScheduleKey);
+        // サーバーに保存できなかった変更は「未反映」のまま残す。
+        // (以前は画面だけ「反映済み」に見えて、実際は保存されていないのに気づけなかった)
+        lastMemberSaveError = error.message || "保存できませんでした。";
         renderMemberScheduleList();
-        setMemberStatus(`${error.message || "保存できませんでした。"} 画面上のチェックは保持しました。ログイン情報を保存している場合は、再度「参加チェックを更新」を押してください。`);
+        setMemberStatus(`⚠ 保存できていません: ${lastMemberSaveError} ログインし直してから、もう一度「参加チェックを更新」を押してください。`);
       } finally {
         memberScheduleList?.querySelectorAll("input[type='checkbox']").forEach((input) => {
           input.disabled = false;

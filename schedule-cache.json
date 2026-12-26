@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-26T01:04:10.122Z",
+  "updatedAt": "2026-12-26T07:14:10.305Z",
   "source": "formatted-schedule-sheet",
   "masterSource": "formatted-schedule-sheet",
   "scheduleCounts": {
@@ -1782,7 +1782,6 @@
     ],
     "2027|1|14|wonder|横浜wonder+leaders|19:30-21:00": [
       "荒井沙也香",
-      "大西正人",
       "小宮留衣"
     ],
     "2027|1|14|wonder|銀座wonder+40代以上|15:00-16:30": [
@@ -1840,7 +1839,8 @@
       "小宮留衣"
     ],
     "2027|1|15|wonder|銀座wonder+marketing|15:00-16:30": [
-      "堂本安莉"
+      "堂本安莉",
+      "大西正人"
     ],
     "2027|1|7|wonder|銀座wonder+新年会|19:30-21:00": [
       "大西正人",

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-27T01:54:10.528Z",
+  "updatedAt": "2026-12-27T08:04:09.703Z",
   "source": "formatted-schedule-sheet",
   "masterSource": "formatted-schedule-sheet",
   "scheduleCounts": {
@@ -1979,6 +1979,15 @@
     ],
     "2027|1|5|regular|レギュラー異業種交流会|13:00-14:00": [
       "大西正人"
+    ],
+    "2027|1|7|regular|レギュラー異業種交流会|13:00-14:00": [
+      "高杉裕輔"
+    ],
+    "2027|1|8|regular|レギュラー異業種交流会|13:00-14:00": [
+      "高杉裕輔"
+    ],
+    "2027|1|29|regular|レギュラー異業種交流会|13:00-14:00": [
+      "高杉裕輔"
     ]
   },
   "schedules": {
